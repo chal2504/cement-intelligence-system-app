@@ -1,0 +1,937 @@
+{
+  "meta": {
+    "edition": 20,
+    "week": "30 nov-6 dic 2026",
+    "dates": "30 nov-6 dic 2026",
+    "timestamp": "2026-11-30"
+  },
+  "hero": {
+    "eyebrow": "Informe de inteligencia - No es noticias, es interpretacion",
+    "title": "El crudo cae cerca de 20% en noviembre, pero la prima de riesgo de Ormuz sigue viva; Jamaica mantiene abierta la importacion de cemento",
+    "lede": "<cite index=\"6-13\">Brent y WTI cerraron noviembre con caidas de 18% a 20%, su primera perdida mensual desde junio.</cite> <cite index=\"6-1\">El 30-nov WTI subio 1.16% a US$84.04 y Brent 1.41% a US$95.07.</cite> El diesel EE.UU. baja y los fletes de graneleros suben. En el Caribe, el mercado jamaiquino sigue con importadores nuevos. Faltan datos verificados de clinker CIF Caribe, petcoke, API2, SCM y divisas (n/d).",
+    "stamp": "Datos al 30-nov-2026 (crudo), 27-nov (gas, fletes) y 23-nov (diesel EIA). Las cifras marcadas EST son estimaciones trianguladas, no precios cotizados. Metodologia y fuentes al pie."
+  },
+  "executiveSummary": [
+    {
+      "title": "Crudo: Brent US$95.07 y WTI US$84.04 el 30-nov",
+      "category": "cost",
+      "categoryLabel": "Costo",
+      "description": "<cite index=\"6-6\">La fuente ve riesgo de que la prima de guerra se reconstruya si los flujos por Ormuz no se aclaran.</cite> El riesgo es de costo energetico alto y volatil."
+    },
+    {
+      "title": "Diesel EE.UU. baja a US$5.695/gal (EIA, 23-nov)",
+      "category": "cost",
+      "categoryLabel": "Costo",
+      "description": "<cite index=\"39-1\">Cayo US$0.242 frente a US$5.937 de la semana previa.</cite> Alivio para logistica terrestre, pero sigue muy por encima del ano pasado."
+    },
+    {
+      "title": "Henry Hub cerca de US$3.49/MMBtu (27-nov)",
+      "category": "cost",
+      "categoryLabel": "Costo",
+      "description": "<cite index=\"54-3\">El cierre del 27-nov fue US$3.49, con +0.67 frente a hace unos 30 dias.</cite> Presion alcista de invierno en el gas."
+    },
+    {
+      "title": "Fletes secos suben en la semana al 27-nov",
+      "category": "cost",
+      "categoryLabel": "Costo",
+      "description": "<cite index=\"12-1,12-2\">El BDI subio 8.76% (Panamax +6.21%, Handysize +1.03%, Supramax +0.33%).</cite> Handysize y Supramax, las clases relevantes para cemento y clinker, subieron poco."
+    },
+    {
+      "title": "Jamaica: licencias de importacion a cinco empresas",
+      "category": "competition",
+      "categoryLabel": "Competencia",
+      "description": "<cite index=\"31-1,31-4\">El gobierno aprobo licencias para cinco empresas por 390,000t combinadas: Rockhard, Tank-Weld, Island Concrete, Gore y The Buying House.</cite> Es la apertura de importacion mas visible del Caribe."
+    },
+    {
+      "title": "Caribbean Cement importa via la red de Cemex",
+      "category": "competition",
+      "categoryLabel": "Competencia",
+      "description": "<cite index=\"29-5\">CCCL importo hasta 23,852t a fines de mayo de 2026 usando la red de Cemex.</cite> El productor local tambien compra afuera cuando hay escasez."
+    },
+    {
+      "title": "CBAM: costo esperado para clinker y cemento de Turquia y Egipto",
+      "category": "regulation",
+      "categoryLabel": "Regulacion",
+      "description": "<cite index=\"20-5\">Participantes del mercado esperan costos CBAM de unos US$12-20/t para origenes turcos o egipcios.</cite> Redirige flujos de exportacion y puede liberar oferta hacia otros mercados (EST)."
+    },
+    {
+      "title": "Turquia: contratos de cemento embolsado con clientes de EE.UU.",
+      "category": "opportunity",
+      "categoryLabel": "Oportunidad",
+      "description": "<cite index=\"22-5\">Medcem acordo 1 millon de t de cemento embolsado a US$66-68/t con clientes de EE.UU. (big bags).</cite> Es un punto de referencia de precio para la ambicion exportadora de Domicem."
+    }
+  ],
+  "risks": {
+    "critical": [
+      {
+        "title": "Volatilidad energetica por Ormuz",
+        "description": "<cite index=\"6-4\">Brent refleja el riesgo del Golfo: ataques a buques, flujos por Ormuz y costo de mover crudo.</cite> Un rebote encareceria combustibles y fletes (EST)."
+      }
+    ],
+    "emerging": [
+      {
+        "title": "Fletes de graneleros al alza",
+        "description": "<cite index=\"12-1\">El BDI subio 8.76% en la semana al 27-nov, con Capesize +13.28%.</cite> Handysize y Supramax apenas se movieron; riesgo de contagio a clases menores (EST)."
+      },
+      {
+        "title": "Costo CBAM sobre clinker y cemento turcos",
+        "description": "<cite index=\"20-5\">Se esperan US$12-20/t de CBAM para origenes turcos o egipcios.</cite> Podria cambiar precios y destinos de oferta (EST)."
+      }
+    ],
+    "opportunities": [
+      {
+        "title": "Apertura de importacion en Jamaica",
+        "description": "<cite index=\"31-3\">La decision se baso en la demanda proyectada de cemento.</cite> Posible mercado de exportacion para Domicem; requiere validar licencias vigentes y aranceles (EST)."
+      },
+      {
+        "title": "Demanda de importacion de cemento en EE.UU.",
+        "description": "<cite index=\"22-2\">Medcem esta totalmente contratado para 2026.</cite> Sugiere oferta apretada de origen turco; Domicem deberia evaluar el nicho de exportacion (EST)."
+      }
+    ]
+  },
+  "priceBoard": [
+    {
+      "group": "Clinker & cemento",
+      "indicator": "Clinker FOB Turquia",
+      "value": "US$44-48/t (punto medio 46)",
+      "numeric": 46.0,
+      "est": false,
+      "week": {
+        "dir": "nd",
+        "sentiment": "neutral",
+        "label": "n/d"
+      },
+      "month": {
+        "dir": "nd",
+        "sentiment": "neutral",
+        "label": "n/d"
+      },
+      "year": {
+        "dir": "nd",
+        "sentiment": "neutral",
+        "label": "n/d"
+      },
+      "reference": "Argus, evaluacion de febrero 2026 (dato mas reciente verificado; sin dato de noviembre)"
+    },
+    {
+      "group": "Clinker & cemento",
+      "indicator": "Cemento granel FOB Turquia (tipo I/II)",
+      "value": "US$53-59/t (punto medio 56)",
+      "numeric": 56.0,
+      "est": false,
+      "week": {
+        "dir": "nd",
+        "sentiment": "neutral",
+        "label": "n/d"
+      },
+      "month": {
+        "dir": "nd",
+        "sentiment": "neutral",
+        "label": "n/d"
+      },
+      "year": {
+        "dir": "nd",
+        "sentiment": "neutral",
+        "label": "n/d"
+      },
+      "reference": "Argus Cement & Clinker Supplement (sin fecha explicita, 1T26; dato mas reciente verificado)"
+    },
+    {
+      "group": "Clinker & cemento",
+      "indicator": "Clinker CIF Caribe (EST)",
+      "value": "n/d",
+      "numeric": null,
+      "est": true,
+      "week": {
+        "dir": "nd",
+        "sentiment": "neutral",
+        "label": "n/d"
+      },
+      "month": {
+        "dir": "nd",
+        "sentiment": "neutral",
+        "label": "n/d"
+      },
+      "year": {
+        "dir": "nd",
+        "sentiment": "neutral",
+        "label": "n/d"
+      },
+      "reference": "No se pudo triangular: no hay flete verificado Turquia-Caribe esta semana"
+    },
+    {
+      "group": "Combustibles",
+      "indicator": "Petcoke FOB USGC (EST)",
+      "value": "n/d",
+      "numeric": null,
+      "est": true,
+      "week": {
+        "dir": "nd",
+        "sentiment": "neutral",
+        "label": "n/d"
+      },
+      "month": {
+        "dir": "nd",
+        "sentiment": "neutral",
+        "label": "n/d"
+      },
+      "year": {
+        "dir": "nd",
+        "sentiment": "neutral",
+        "label": "n/d"
+      },
+      "reference": "Sin fuente verificada esta semana"
+    },
+    {
+      "group": "Combustibles",
+      "indicator": "Carbon API2",
+      "value": "n/d",
+      "numeric": null,
+      "est": false,
+      "week": {
+        "dir": "nd",
+        "sentiment": "neutral",
+        "label": "n/d"
+      },
+      "month": {
+        "dir": "nd",
+        "sentiment": "neutral",
+        "label": "n/d"
+      },
+      "year": {
+        "dir": "nd",
+        "sentiment": "neutral",
+        "label": "n/d"
+      },
+      "reference": "Sin fuente verificada esta semana"
+    },
+    {
+      "group": "Combustibles",
+      "indicator": "Gas Henry Hub (futuro frente)",
+      "value": "US$3.49/MMBtu",
+      "numeric": 3.49,
+      "est": false,
+      "week": {
+        "dir": "down",
+        "sentiment": "favorable",
+        "label": "▼ US$0.26 (vs 20-nov: 3.75)"
+      },
+      "month": {
+        "dir": "up",
+        "sentiment": "adverse",
+        "label": "▲ US$0.67 vs ~30 dias"
+      },
+      "year": {
+        "dir": "nd",
+        "sentiment": "neutral",
+        "label": "n/d"
+      },
+      "reference": "fueldataportal.com, cierre 27-nov-2026 (el spot EIA/FRED fue US$3.30 el 24-nov)"
+    },
+    {
+      "group": "Combustibles",
+      "indicator": "Diesel retail EE.UU. (EIA)",
+      "value": "US$5.695/gal",
+      "numeric": 5.695,
+      "est": false,
+      "week": {
+        "dir": "down",
+        "sentiment": "favorable",
+        "label": "▼ US$0.242"
+      },
+      "month": {
+        "dir": "down",
+        "sentiment": "favorable",
+        "label": "▼ US$0.657 vs 26-oct (6.352)"
+      },
+      "year": {
+        "dir": "up",
+        "sentiment": "adverse",
+        "label": "▲ +US$2.07 (a 16-nov)"
+      },
+      "reference": "EIA semanal via OilPriceAPI, 23-nov-2026; comparativos 26-oct (smallfleethq) y variacion interanual a 16-nov (thinkingonenergy)"
+    },
+    {
+      "group": "SCM (materiales cementantes suplementarios)",
+      "indicator": "Fly ash (EST)",
+      "value": "n/d",
+      "numeric": null,
+      "est": true,
+      "week": {
+        "dir": "nd",
+        "sentiment": "neutral",
+        "label": "n/d"
+      },
+      "month": {
+        "dir": "nd",
+        "sentiment": "neutral",
+        "label": "n/d"
+      },
+      "year": {
+        "dir": "nd",
+        "sentiment": "neutral",
+        "label": "n/d"
+      },
+      "reference": "Sin fuente verificada esta semana"
+    },
+    {
+      "group": "SCM (materiales cementantes suplementarios)",
+      "indicator": "Escoria GGBFS (EST)",
+      "value": "n/d",
+      "numeric": null,
+      "est": true,
+      "week": {
+        "dir": "nd",
+        "sentiment": "neutral",
+        "label": "n/d"
+      },
+      "month": {
+        "dir": "nd",
+        "sentiment": "neutral",
+        "label": "n/d"
+      },
+      "year": {
+        "dir": "nd",
+        "sentiment": "neutral",
+        "label": "n/d"
+      },
+      "reference": "Sin fuente verificada esta semana"
+    },
+    {
+      "group": "Fletes maritimos",
+      "indicator": "BDI (Baltic Dry Index)",
+      "value": "n/d (nivel no verificado)",
+      "numeric": null,
+      "est": false,
+      "week": {
+        "dir": "up",
+        "sentiment": "adverse",
+        "label": "▲ 8.76%"
+      },
+      "month": {
+        "dir": "nd",
+        "sentiment": "neutral",
+        "label": "n/d"
+      },
+      "year": {
+        "dir": "nd",
+        "sentiment": "neutral",
+        "label": "n/d"
+      },
+      "reference": "Capital Link Shipping, semana al 27-nov-2026"
+    },
+    {
+      "group": "Fletes maritimos",
+      "indicator": "Handysize (BHSI)",
+      "value": "n/d US$/dia",
+      "numeric": null,
+      "est": false,
+      "week": {
+        "dir": "up",
+        "sentiment": "adverse",
+        "label": "▲ 1.03%"
+      },
+      "month": {
+        "dir": "nd",
+        "sentiment": "neutral",
+        "label": "n/d"
+      },
+      "year": {
+        "dir": "nd",
+        "sentiment": "neutral",
+        "label": "n/d"
+      },
+      "reference": "Capital Link Shipping, semana al 27-nov-2026"
+    },
+    {
+      "group": "Fletes maritimos",
+      "indicator": "Supramax (BSI)",
+      "value": "n/d US$/dia",
+      "numeric": null,
+      "est": false,
+      "week": {
+        "dir": "up",
+        "sentiment": "adverse",
+        "label": "▲ 0.33%"
+      },
+      "month": {
+        "dir": "nd",
+        "sentiment": "neutral",
+        "label": "n/d"
+      },
+      "year": {
+        "dir": "nd",
+        "sentiment": "neutral",
+        "label": "n/d"
+      },
+      "reference": "Capital Link Shipping, semana al 27-nov-2026"
+    },
+    {
+      "group": "Fletes maritimos",
+      "indicator": "Panamax (BPI)",
+      "value": "n/d US$/dia",
+      "numeric": null,
+      "est": false,
+      "week": {
+        "dir": "up",
+        "sentiment": "adverse",
+        "label": "▲ 6.21%"
+      },
+      "month": {
+        "dir": "nd",
+        "sentiment": "neutral",
+        "label": "n/d"
+      },
+      "year": {
+        "dir": "nd",
+        "sentiment": "neutral",
+        "label": "n/d"
+      },
+      "reference": "Capital Link Shipping, semana al 27-nov-2026"
+    },
+    {
+      "group": "Macro & divisas",
+      "indicator": "Brent",
+      "value": "US$95.07/bbl",
+      "numeric": 95.07,
+      "est": false,
+      "week": {
+        "dir": "up",
+        "sentiment": "adverse",
+        "label": "▲ 3.7% (7 dias, a 95.94)"
+      },
+      "month": {
+        "dir": "down",
+        "sentiment": "favorable",
+        "label": "▼ ~18-20% (noviembre)"
+      },
+      "year": {
+        "dir": "up",
+        "sentiment": "adverse",
+        "label": "▲ +49.9% YTD (25-nov)"
+      },
+      "reference": "TradingNews cierre 30-nov-2026; semana: OilPriceAPI 30-nov; YTD: crudeoilprices.today 25-nov. Hay fuentes con niveles distintos (OilPriceAPI 95.94; oilprice.net 88.91)"
+    },
+    {
+      "group": "Macro & divisas",
+      "indicator": "WTI",
+      "value": "US$84.04/bbl",
+      "numeric": 84.04,
+      "est": false,
+      "week": {
+        "dir": "up",
+        "sentiment": "adverse",
+        "label": "▲ 2.4% (7 dias, a 83.60)"
+      },
+      "month": {
+        "dir": "down",
+        "sentiment": "favorable",
+        "label": "▼ ~18-20% (noviembre)"
+      },
+      "year": {
+        "dir": "up",
+        "sentiment": "adverse",
+        "label": "▲ +42.0% YTD (25-nov)"
+      },
+      "reference": "TradingNews cierre 30-nov-2026; semana: OilPriceAPI 30-nov; YTD: crudeoilprices.today 25-nov"
+    },
+    {
+      "group": "Macro & divisas",
+      "indicator": "USD/TRY",
+      "value": "n/d",
+      "numeric": null,
+      "est": false,
+      "week": {
+        "dir": "nd",
+        "sentiment": "neutral",
+        "label": "n/d"
+      },
+      "month": {
+        "dir": "nd",
+        "sentiment": "neutral",
+        "label": "n/d"
+      },
+      "year": {
+        "dir": "nd",
+        "sentiment": "neutral",
+        "label": "n/d"
+      },
+      "reference": "Sin fuente verificada esta semana"
+    },
+    {
+      "group": "Macro & divisas",
+      "indicator": "USD/COP",
+      "value": "n/d",
+      "numeric": null,
+      "est": false,
+      "week": {
+        "dir": "nd",
+        "sentiment": "neutral",
+        "label": "n/d"
+      },
+      "month": {
+        "dir": "nd",
+        "sentiment": "neutral",
+        "label": "n/d"
+      },
+      "year": {
+        "dir": "nd",
+        "sentiment": "neutral",
+        "label": "n/d"
+      },
+      "reference": "Sin fuente verificada esta semana"
+    },
+    {
+      "group": "Macro & divisas",
+      "indicator": "USD/DOP",
+      "value": "n/d",
+      "numeric": null,
+      "est": false,
+      "week": {
+        "dir": "nd",
+        "sentiment": "neutral",
+        "label": "n/d"
+      },
+      "month": {
+        "dir": "nd",
+        "sentiment": "neutral",
+        "label": "n/d"
+      },
+      "year": {
+        "dir": "nd",
+        "sentiment": "neutral",
+        "label": "n/d"
+      },
+      "reference": "Sin fuente verificada esta semana"
+    }
+  ],
+  "landedCostChart": {
+    "origins": [
+      {
+        "origin": "Colombia",
+        "fob": null,
+        "freight": null,
+        "total": null
+      },
+      {
+        "origin": "Egipto",
+        "fob": null,
+        "freight": null,
+        "total": null
+      },
+      {
+        "origin": "Argelia",
+        "fob": null,
+        "freight": null,
+        "total": null
+      },
+      {
+        "origin": "Turquia",
+        "fob": 56,
+        "freight": null,
+        "total": null
+      },
+      {
+        "origin": "Vietnam",
+        "fob": null,
+        "freight": null,
+        "total": null
+      }
+    ]
+  },
+  "boardBox": {
+    "argosPR": "Costos: diesel EE.UU. a la baja y crudo volatil (Brent US$95.07). Sin datos verificados esta semana de clinker CIF Caribe, petcoke ni API2, por lo que no se calculo el costo puesto. El mercado de PR ya mostraba debilidad (consumo -3.2% en mayo 2026, titular de Cemnet).",
+    "domicem": "Jamaica sigue con importadores nuevos y licencias, lo que muestra demanda de importacion en el Caribe (EST). Para EE.UU., Medcem tiene contratos de embolsado a US$66-68/t, un precio de referencia. El costo puesto desde RD no se calculo por falta de datos verificados.",
+    "questions": [
+      "¿Cubrimos exposicion a diesel y combustibles ante la volatilidad de Ormuz?",
+      "¿Cuando vencen las licencias de importacion de Jamaica y debe Domicem abordar a esos importadores?",
+      "¿Que precio puesto en Florida/Golfo necesita Domicem para competir con cemento embolsado turco a US$66-68/t FOB?"
+    ]
+  },
+  "sections": [
+    {
+      "id": "s2",
+      "num": 2,
+      "title": "Materias primas",
+      "subtitle": "Clinker y cemento",
+      "subsections": [
+        {
+          "title": "Clinker",
+          "content": "<cite index=\"20-1\">Argus evaluo el clinker FOB Turquia de febrero en US$44-48/t.</cite> No hay dato de noviembre verificado.",
+          "why": "Caribe: base de costo para importadores de clinker; el CIF Caribe no pudo triangularse (n/d)."
+        },
+        {
+          "title": "Cemento granel",
+          "content": "<cite index=\"19-1\">Argus mostro cemento granel tipo I/II FOB Turquia entre US$53 y US$59/t.</cite> Dato sin fecha precisa (1T26).",
+          "why": "Caribe: referencia de oferta competidora en importaciones."
+        },
+        {
+          "title": "Vietnam",
+          "content": "<cite index=\"20-8\">Argus oyo precios FOB en los US$30 altos por tonelada para cemento vietnamita; un comprador de EE.UU. oyo precios significativamente mayores.</cite>",
+          "why": "Caribe: origen barato pero con oferta limitada."
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "num": 3,
+      "title": "Combustibles",
+      "subtitle": "Crudo, diesel y gas",
+      "subsections": [
+        {
+          "title": "Crudo",
+          "content": "<cite index=\"6-1\">WTI cerro a US$84.04 y Brent a US$95.07 el 30-nov.</cite> Otras fuentes muestran niveles algo distintos.",
+          "why": "Caribe: el crudo mueve fletes, diesel y combustible de planta."
+        },
+        {
+          "title": "Diesel EE.UU.",
+          "content": "<cite index=\"39-1\">EIA: US$5.695/gal el 23-nov, US$0.242 menos que el 16-nov.</cite>",
+          "why": "Caribe: alivio en costo de distribucion; el dato EIA del 30-nov se publica despues de este informe."
+        },
+        {
+          "title": "Gas, petcoke y carbon",
+          "content": "<cite index=\"54-3\">Henry Hub cerro en US$3.49 el 27-nov.</cite> Petcoke USGC y API2: n/d.",
+          "why": "Caribe: sin precio de petcoke no se puede cerrar el costo de horno."
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "num": 4,
+      "title": "Fletes maritimos",
+      "subtitle": "Graneleros secos",
+      "subsections": [
+        {
+          "title": "BDI",
+          "content": "<cite index=\"12-1\">El BDI subio 8.76% en la semana al 27-nov, con Capesize +13.28%.</cite>",
+          "why": "Caribe: la subida viene de buques grandes, no de los que cargan cemento."
+        },
+        {
+          "title": "Handysize y Supramax",
+          "content": "<cite index=\"12-2\">Handysize subio 1.03% y Supramax 0.33%.</cite> Niveles en US$/dia: n/d.",
+          "why": "Caribe: estas clases son las usuales para cemento y clinker (EST); impacto leve."
+        },
+        {
+          "title": "Panamax",
+          "content": "<cite index=\"12-1\">Panamax subio 6.21% en la semana.</cite>",
+          "why": "Caribe: relevante para clinker en cargas grandes desde Colombia o Turquia (EST)."
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "num": 5,
+      "title": "Importaciones",
+      "subtitle": "Flujos e importadores",
+      "subsections": [
+        {
+          "title": "Jamaica",
+          "content": "<cite index=\"31-2\">Jamaica aprobo licencias a cinco empresas para importar 390,000t combinadas.</cite>",
+          "why": "Caribe: mercado donde la escasez abrio la puerta a importadores independientes."
+        },
+        {
+          "title": "Turquia hacia EE.UU.",
+          "content": "<cite index=\"22-5\">Medcem acordo 1 millon de t de embolsado a US$66-68/t con clientes de EE.UU.</cite>",
+          "why": "Domicem: referencia de precio para exportar a EE.UU."
+        },
+        {
+          "title": "Competidor turco",
+          "content": "<cite index=\"22-7\">Medcem planea sumar casi 1 millon de t a su molienda para 2027, hasta 9 millones de t.</cite>",
+          "why": "Domicem: mas oferta turca en los proximos anos (EST)."
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "num": 6,
+      "title": "SCM",
+      "subtitle": "Cenizas y escoria",
+      "subsections": [
+        {
+          "title": "Fly ash",
+          "content": "Sin precio verificado esta semana (n/d).",
+          "why": "Caribe: no hay base para evaluar sustitucion de clinker."
+        },
+        {
+          "title": "Escoria GGBFS",
+          "content": "Sin precio verificado esta semana (n/d).",
+          "why": "Caribe: pendiente de cotizacion."
+        },
+        {
+          "title": "Lectura",
+          "content": "Sin datos, no se hace proyeccion de SCM.",
+          "why": "Caribe: recomendado levantar cotizaciones directas de proveedores."
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "num": 7,
+      "title": "Competencia",
+      "subtitle": "Productores e importadores",
+      "subsections": [
+        {
+          "title": "Cemex / Caribbean Cement",
+          "content": "<cite index=\"29-5\">CCCL importo hasta 23,852t via la red de Cemex a fines de mayo de 2026.</cite>",
+          "why": "Caribe: los productores locales tambien importan cuando hay escasez."
+        },
+        {
+          "title": "Importadores independientes",
+          "content": "<cite index=\"31-4\">Las licencias fueron para Rockhard, Tank-Weld, Island Concrete, Gore y The Buying House.</cite>",
+          "why": "Caribe: competencia nueva en Jamaica; vigilar si replican modelo en otras islas (EST)."
+        },
+        {
+          "title": "Medcem",
+          "content": "<cite index=\"22-2\">Medcem esta totalmente contratado para 2026.</cite>",
+          "why": "Domicem: competidor de exportacion a EE.UU."
+        }
+      ]
+    },
+    {
+      "id": "s8",
+      "num": 8,
+      "title": "Caribe",
+      "subtitle": "Mercados insulares",
+      "subsections": [
+        {
+          "title": "Jamaica oferta",
+          "content": "<cite index=\"29-1\">CCCL dijo que la oferta mejoro mas de 20% tras las lluvias de abril 2026.</cite>",
+          "why": "Caribe: la escasez de abril-mayo abrio la importacion."
+        },
+        {
+          "title": "Jamaica precios",
+          "content": "<cite index=\"37-10\">En noviembre 2026 una bolsa de 42.5 kg costaba J$1,552.50 de un importador nuevo y J$1,700 de lista para Carib Cement.</cite> Fuente secundaria.",
+          "why": "Caribe: los importadores compiten por precio frente al productor local."
+        },
+        {
+          "title": "Otros mercados",
+          "content": "Sin noticia verificada esta semana de RD, Guyana, Barbados, Bahamas, Surinam, Trinidad o Haiti.",
+          "why": "Caribe: ampliar monitoreo la proxima edicion."
+        }
+      ]
+    },
+    {
+      "id": "s9",
+      "num": 9,
+      "title": "Construccion",
+      "subtitle": "Demanda",
+      "subsections": [
+        {
+          "title": "Puerto Rico",
+          "content": "<cite index=\"31-7\">Un titular de Cemnet reporta que el consumo de cemento en PR bajo 3.2% en mayo 2026, a 55,291t.</cite> Solo se vio el titular.",
+          "why": "Argos PR: demanda local debil en el dato mas reciente visto."
+        },
+        {
+          "title": "Jamaica",
+          "content": "<cite index=\"32-8\">En abril, un ejecutivo advirtio que la escasez podria afectar la recuperacion tras el huracan Melissa.</cite>",
+          "why": "Caribe: reconstruccion sostiene demanda (EST)."
+        },
+        {
+          "title": "RD y otros",
+          "content": "Sin dato verificado esta semana.",
+          "why": "Domicem: pendiente."
+        }
+      ]
+    },
+    {
+      "id": "s10",
+      "num": 10,
+      "title": "Regulacion",
+      "subtitle": "CBAM, aranceles y licencias",
+      "subsections": [
+        {
+          "title": "CBAM",
+          "content": "<cite index=\"20-5\">Se esperan costos CBAM de US$12-20/t para clinker y cemento turcos o egipcios.</cite>",
+          "why": "Caribe: afecta competitividad de origenes hacia Europa y puede redirigir oferta (EST)."
+        },
+        {
+          "title": "Licencias Jamaica",
+          "content": "<cite index=\"37-9\">Jamaica Homes News dice que las aprobaciones del 17-jun fueron por seis meses.</cite>",
+          "why": "Caribe: segun esa fuente, vencerian hacia mediados de diciembre (estimacion propia)."
+        },
+        {
+          "title": "EE.UU.",
+          "content": "Sin novedad verificada esta semana sobre Seccion 232/301 o antidumping de cemento.",
+          "why": "Domicem: validar con asesor aduanero."
+        }
+      ]
+    },
+    {
+      "id": "s11",
+      "num": 11,
+      "title": "Finanzas",
+      "subtitle": "Divisas y costo de capital",
+      "subsections": [
+        {
+          "title": "Divisas",
+          "content": "USD/TRY, USD/COP y USD/DOP: n/d esta semana.",
+          "why": "Domicem: sin dato no se puede evaluar el impacto cambiario."
+        },
+        {
+          "title": "Energia",
+          "content": "<cite index=\"6-13\">Brent y WTI cayeron entre 18% y 20% en noviembre.</cite>",
+          "why": "Caribe: alivio mensual en costos de energia, con riesgo de rebote."
+        },
+        {
+          "title": "Cobertura",
+          "content": "Sin datos de tasas o swaps verificados.",
+          "why": "Argos PR: pendiente."
+        }
+      ]
+    },
+    {
+      "id": "s12",
+      "num": 12,
+      "title": "ESG",
+      "subtitle": "Carbono",
+      "subsections": [
+        {
+          "title": "CBAM y clinker",
+          "content": "<cite index=\"20-4\">Argus indica que estos costos se trasladarian a consumidores europeos.</cite>",
+          "why": "Caribe: presiona origenes con alta intensidad de carbono (EST)."
+        },
+        {
+          "title": "Emisiones",
+          "content": "Sin dato ESG verificado esta semana.",
+          "why": "Argos PR: pendiente."
+        },
+        {
+          "title": "SCM",
+          "content": "Sin dato verificado.",
+          "why": "Domicem: oportunidad de sustitucion por evaluar."
+        }
+      ]
+    },
+    {
+      "id": "s13",
+      "num": 13,
+      "title": "Tecnologia",
+      "subtitle": "Operaciones",
+      "subsections": [
+        {
+          "title": "Expansion de hornos",
+          "content": "<cite index=\"31-5\">CCCL cito ajustes operativos ligados a trabajos de ampliacion de horno.</cite>",
+          "why": "Caribe: la expansion puede cambiar la oferta local de Jamaica (EST)."
+        },
+        {
+          "title": "Molienda",
+          "content": "<cite index=\"22-7\">Medcem suma molienda hasta 9 millones de t para 2027.</cite>",
+          "why": "Domicem: oferta competidora creciente."
+        },
+        {
+          "title": "Digital",
+          "content": "Sin novedad verificada esta semana.",
+          "why": "Argos PR: pendiente."
+        }
+      ]
+    }
+  ],
+  "news": [
+    {
+      "category": "📦 Materias primas, combustibles & fletes",
+      "title": "Oil Price Forecast: WTI y Brent cierran noviembre tras ataques en Ormuz",
+      "source": "TradingNews",
+      "date": "2026-11-30",
+      "url": "https://www.tradingnews.com/news/oil-price-forecast-wti-holds-8404-brent-9507-as-hormuz-strikes-revive-targets-of-8870-usd-and-100-usd",
+      "domicemImpact": false
+    },
+    {
+      "category": "📦 Materias primas, combustibles & fletes",
+      "title": "Capital Link: actualizacion semanal de acciones navieras, semana al 27-nov",
+      "source": "Capital Link Shipping",
+      "date": "2026-11-30",
+      "url": "https://capitallink.substack.com/p/capital-link-shippings-weekly-stock-faa",
+      "domicemImpact": false
+    },
+    {
+      "category": "📦 Materias primas, combustibles & fletes",
+      "title": "Diesel EE.UU.: promedio EIA de US$5.695/gal el 23-nov",
+      "source": "OilPriceAPI (datos EIA)",
+      "date": "2026-11-23",
+      "url": "https://www.oilpriceapi.com/diesel-prices",
+      "domicemImpact": false
+    },
+    {
+      "category": "🏢 Empresas & competencia",
+      "title": "Jamaica aprueba importaciones adicionales de cemento para aliviar la escasez",
+      "source": "Cemnet",
+      "date": "2026-06-22",
+      "url": "https://www.cemnet.com/News/story/181560/jamaica-approves-additional-cement-imports-to-ease-shortages.html",
+      "domicemImpact": true
+    },
+    {
+      "category": "🏝️ Caribe & construccion",
+      "title": "The Kiln at Rockfort: asignaciones de importacion y precios en Jamaica",
+      "source": "Jamaica Homes News",
+      "date": "2026-11-19",
+      "url": "https://news.jamaica-homes.com/2026/11/19/the-kiln-at-rockfort/",
+      "domicemImpact": true
+    },
+    {
+      "category": "🏢 Empresas & competencia",
+      "title": "Caribbean Cement informa mejor suministro tras la disrupcion",
+      "source": "Global Cement",
+      "date": "2026-06-03",
+      "url": "https://www.globalcement.com/news/20839-caribbean-cement-company-reports-improved-supply-following-recent-disruption",
+      "domicemImpact": false
+    },
+    {
+      "category": "⚖️ Regulacion & macro",
+      "title": "Argus: exportaciones de clinker a Africa Occidental y costos CBAM esperados",
+      "source": "Argus Media",
+      "date": "2026-05",
+      "url": "https://www.argusmedia.com/en/news-and-insights/latest-market-news/2824280-clinker-exports-to-w-africa-increase-in-1q",
+      "domicemImpact": false
+    },
+    {
+      "category": "EE.UU. — Importacion/Exportacion",
+      "title": "Medcem de Turquia, totalmente contratada para 2026 con precios mas altos",
+      "source": "S&P Global Commodity Insights",
+      "date": "2025-12-04",
+      "url": "https://www.spglobal.com/energy/en/news-research/latest-news/fertilizers/120425-turkeys-medcem-fully-booked-for-2026-with-higher-cement-clinker-prices",
+      "domicemImpact": true
+    }
+  ],
+  "marketMoves": [
+    {
+      "actor": "Rockhard Cement, Tank-Weld Metals, Island Concrete, Gore Developments, The Buying House",
+      "action": "import-license",
+      "market": "Jamaica",
+      "detail": "<cite index=\"31-1,31-4\">El gobierno aprobo licencias para cinco empresas para importar 390,000t de cemento combinadas: Rockhard, Tank-Weld, Island Concrete, Gore y The Buying House.</cite>",
+      "impact": "Analisis: hay un canal de importadores independientes en Jamaica que Domicem podria abastecer, si las licencias siguen vigentes y el arancel lo permite (EST).",
+      "url": "https://www.cemnet.com/News/story/181560/jamaica-approves-additional-cement-imports-to-ease-shortages.html"
+    },
+    {
+      "actor": "Jamaica Logistics International, Rock Hard Cement, TankWeld, Island Concrete, Gore, The Buying House",
+      "action": "import-license",
+      "market": "Jamaica",
+      "detail": "<cite index=\"37-9\">Jamaica Homes News dice que el 17-jun se anunciaron aprobaciones por seis meses: 100,000t para Jamaica Logistics y para Rock Hard, 60,000t para TankWeld y para Island Concrete, 20,000t para Gore y 150,000t para The Buying House.</cite> Esta fuente suma seis empresas y 490,000t, y difiere del reporte de Cemnet (cinco empresas, 390,000t).",
+      "impact": "Analisis: si las aprobaciones fueron por seis meses desde junio, vencerian hacia mediados de diciembre; seria el momento de una renovacion y de contactar importadores (estimacion propia, fuente secundaria).",
+      "url": "https://news.jamaica-homes.com/2026/11/19/the-kiln-at-rockfort/"
+    },
+    {
+      "actor": "The Buying House",
+      "action": "import-license",
+      "market": "Jamaica",
+      "detail": "<cite index=\"28-4\">The Buying House recibio aprobacion en abril por las disrupciones en Caribbean Cement; luego se aprobaron otros tres o cuatro importadores.</cite>",
+      "impact": "Analisis: la licencia de abril fue la puerta de entrada; el gobierno la amplio rapido, lo que indica que podria repetirse en otras islas si hay escasez (EST).",
+      "url": "https://www.cemnet.com/News/story/181544/minister-reports-jamaican-cement-market-stabilisation.html"
+    },
+    {
+      "actor": "Caribbean Cement Co (Cemex)",
+      "action": "market-opportunity",
+      "market": "Jamaica",
+      "detail": "<cite index=\"29-5\">CCCL dijo que importo hasta 23,852t de cemento a fines de mayo de 2026 usando la red de Cemex, con mas envios previstos.</cite>",
+      "impact": "Analisis: Cemex puede cubrir faltantes con su red regional, lo que limita el espacio de importadores independientes y de Domicem (EST).",
+      "url": "https://www.globalcement.com/news/20839-caribbean-cement-company-reports-improved-supply-following-recent-disruption"
+    },
+    {
+      "actor": "Medcem (Turquia)",
+      "action": "new-capacity",
+      "market": "EE.UU.",
+      "detail": "<cite index=\"22-5,22-7\">Medcem acordo 1 millon de t de embolsado a US$66-68/t con clientes de EE.UU. y planea sumar casi 1 millon de t de molienda para 2027, hasta 9 millones de t.</cite>",
+      "impact": "Analisis: Medcem es un competidor de Domicem en el mercado de importacion de EE.UU. y marca un precio de referencia en embolsado (EST).",
+      "url": "https://www.spglobal.com/energy/en/news-research/latest-news/fertilizers/120425-turkeys-medcem-fully-booked-for-2026-with-higher-cement-clinker-prices"
+    }
+  ]
+}
