@@ -1,28 +1,28 @@
 {
- "updated": "2026-12-01",
- "updatedLabel": "1 dic 2026",
+ "updated": "2026-12-02",
+ "updatedLabel": "2 dic 2026",
  "indicators": [
   {
    "label": "Brent",
-   "value": "US$90.70/bbl",
-   "delta": "▲ 0.3% dia",
+   "value": "US$96.16/bbl",
+   "delta": "▲ 1.5% dia",
    "sentiment": "adverse"
   },
   {
    "label": "WTI",
-   "value": "US$82.58/bbl",
-   "delta": "▲ 0.2% dia",
+   "value": "US$87.85/bbl",
+   "delta": "▲ 1.6% dia",
    "sentiment": "adverse"
   },
   {
    "label": "Flete BDI",
-   "value": "3,079 (30 nov)",
-   "delta": "▼ 1.9% dia",
+   "value": "3,049 (1 dic)",
+   "delta": "▼ 1.0% dia",
    "sentiment": "favorable"
   },
   {
    "label": "USD/DOP",
-   "value": "60.09",
+   "value": "~60.09 (1 dic)",
    "delta": "≈",
    "sentiment": "neutral"
   }
