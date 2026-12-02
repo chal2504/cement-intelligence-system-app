@@ -4,14 +4,14 @@
  "indicators": [
   {
    "label": "Brent",
-   "value": "US$94.79/bbl",
-   "delta": "▲ 4.8% dia",
+   "value": "US$96.30/bbl",
+   "delta": "▲ 1.6% dia",
    "sentiment": "adverse"
   },
   {
    "label": "WTI",
-   "value": "US$86.41/bbl",
-   "delta": "▲ 4.9% dia",
+   "value": "US$87.70/bbl",
+   "delta": "▲ 1.5% dia",
    "sentiment": "adverse"
   },
   {
@@ -28,8 +28,8 @@
   }
  ],
  "breaking": {
-  "title": "Crudo se dispara cerca de 5% por ataques a buques en el Estrecho de Ormuz",
-  "detail": "Según el reporte, el petróleo subió casi 5% tras nuevos ataques iraníes a embarcaciones en el Estrecho de Ormuz. Los futuros de Brent cerraron en US$94.79 (+4.81%) y el WTI en US$86.41 (+4.87%) el 1 de diciembre. Los valores de Brent, WTI y BDI corresponden al último cierre disponible (1 dic).",
-  "url": "https://eurasiabusinessnews.com/2026/12/02/u-s-stock-market-today-december-1-2026-nasdaq-climbs-1-3-oil-price-at-91-gold-at-3654/"
+  "title": "Crudo extiende el repunte tras alza de casi 5% el martes por ataques en el Estrecho de Ormuz",
+  "detail": "Segun EnergyNow (cotizaciones de Reuters), el WTI sube a US$87.70 y el Brent a US$96.30, tras un repunte cercano al 5% el martes en ambos referentes. La fuente atribuye el alza a ataques a buques en el Estrecho de Ormuz y a menores inventarios de crudo en EE. UU., y anota que la expectativa de un excedente global en 2027 podria limitar mas alzas.",
+  "url": "https://energynow.com/2026/12/oil-prices-extend-rally-as-strait-of-hormuz-shipping-attacks-push-wti-above-87-and-brent-above-96/"
  }
 }
