@@ -4,25 +4,25 @@
  "indicators": [
   {
    "label": "Brent",
-   "value": "US$89.98/bbl",
+   "value": "US$89.98/bbl (cierre 8 dic)",
    "delta": "≈",
    "sentiment": "neutral"
   },
   {
    "label": "WTI",
-   "value": "US$81.79/bbl",
+   "value": "US$81.79/bbl (cierre 8 dic)",
    "delta": "≈",
    "sentiment": "neutral"
   },
   {
    "label": "Flete BDI",
-   "value": "3,336",
+   "value": "3,336 (8 dic)",
    "delta": "▲ 1.2% dia",
    "sentiment": "adverse"
   },
   {
    "label": "USD/DOP",
-   "value": "61.48",
+   "value": "61.49",
    "delta": "≈",
    "sentiment": "neutral"
   }
