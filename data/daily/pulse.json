@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-08",
- "updatedLabel": "8 dic 2026",
+ "updated": "2026-12-09",
+ "updatedLabel": "9 dic 2026",
  "indicators": [
   {
    "label": "Brent",
@@ -22,7 +22,7 @@
   },
   {
    "label": "USD/DOP",
-   "value": "61.49",
+   "value": "61.48",
    "delta": "≈",
    "sentiment": "neutral"
   }
