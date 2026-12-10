@@ -4,13 +4,13 @@
  "indicators": [
   {
    "label": "Brent",
-   "value": "US$90.60/bbl",
+   "value": "US$90.63/bbl",
    "delta": "≈",
    "sentiment": "neutral"
   },
   {
    "label": "WTI",
-   "value": "US$82.32/bbl",
+   "value": "US$82.28/bbl",
    "delta": "≈",
    "sentiment": "neutral"
   },
