@@ -4,28 +4,32 @@
  "indicators": [
   {
    "label": "Brent",
-   "value": "US$89.02/bbl",
-   "delta": "▼ 1.3% dia",
+   "value": "US$87.35/bbl",
+   "delta": "▼ 3.1% dia",
    "sentiment": "favorable"
   },
   {
    "label": "WTI",
-   "value": "US$80.73/bbl",
-   "delta": "▼ 1.4% dia",
+   "value": "US$79.26/bbl",
+   "delta": "▼ 3.2% dia",
    "sentiment": "favorable"
   },
   {
    "label": "Flete BDI",
-   "value": "3,357 (9 dic)",
-   "delta": "▲ 0.6% dia",
-   "sentiment": "adverse"
+   "value": "3,273 (cierre 10 dic)",
+   "delta": "▼ 2.5% dia",
+   "sentiment": "favorable"
   },
   {
    "label": "USD/DOP",
-   "value": "61.89",
+   "value": "61.87",
    "delta": "≈",
    "sentiment": "neutral"
   }
  ],
- "breaking": null
+ "breaking": {
+  "title": "Crudo cae ~3%: Brent bajo US$90 y WTI bajo US$80",
+  "detail": "Oilprice.com reporta una caída marcada del crudo esta semana, con Brent por debajo de US$90/bbl y WTI por debajo de US$80/bbl, ante reportes de mayores exportaciones desde Medio Oriente. En la cotización publicada en esa página, Brent bajaba 3.14% (US$87.35) y WTI 3.24% (US$79.26).",
+  "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Slide-as-Markets-Bet-on-a-Middle-East-Supply-Recovery.html"
+ }
 }
