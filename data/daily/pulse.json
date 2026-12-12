@@ -4,8 +4,8 @@
  "indicators": [
   {
    "label": "Brent",
-   "value": "US$84.42/bbl",
-   "delta": "▼ 6.4% dia",
+   "value": "US$84.80/bbl",
+   "delta": "▼ 6.0% dia",
    "sentiment": "favorable"
   },
   {
@@ -28,8 +28,8 @@
   }
  ],
  "breaking": {
-  "title": "Brent se desploma cerca de 6% y cae a ~US$85, el nivel mas bajo desde agosto",
-  "detail": "Segun FXStreet, la caida de casi 6% del Brent hacia los US$85 por barril, el nivel mas bajo desde agosto, se debio a noticias de que volumenes record de crudo estan pasando por el Golfo Persico. El articulo añade que la Agencia Internacional de Energia preve un excedente de oferta de 2.5 millones de barriles diarios en 2027.",
+  "title": "Crudo se desploma ~6%: Brent cae a ~US$85, minimo desde agosto",
+  "detail": "Segun FXStreet (11 dic 2026), el Brent cayo cerca de 6% hasta unos US$85 por barril, su nivel mas bajo desde agosto, por noticias de volumenes record de crudo transitando el Golfo Persico. El articulo tambien cita que la AIE preve un excedente de oferta de 2.5 millones de barriles diarios para 2027.",
   "url": "https://www.fxstreet.com/analysis/the-oil-price-saves-the-day-202612111444"
  }
 }
