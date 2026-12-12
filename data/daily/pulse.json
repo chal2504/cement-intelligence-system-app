@@ -1,35 +1,35 @@
 {
- "updated": "2026-12-11",
- "updatedLabel": "11 dic 2026",
+ "updated": "2026-12-12",
+ "updatedLabel": "12 dic 2026",
  "indicators": [
   {
    "label": "Brent",
-   "value": "US$87.35/bbl",
-   "delta": "▼ 3.1% dia",
+   "value": "US$84.42/bbl",
+   "delta": "▼ 6.4% dia",
    "sentiment": "favorable"
   },
   {
    "label": "WTI",
-   "value": "US$79.26/bbl",
-   "delta": "▼ 3.2% dia",
+   "value": "US$76.95/bbl",
+   "delta": "▼ 6.1% dia",
    "sentiment": "favorable"
   },
   {
    "label": "Flete BDI",
-   "value": "3,273 (cierre 10 dic)",
-   "delta": "▼ 2.5% dia",
+   "value": "3,247",
+   "delta": "▼ 0.8% dia",
    "sentiment": "favorable"
   },
   {
    "label": "USD/DOP",
-   "value": "61.87",
+   "value": "61.89",
    "delta": "≈",
    "sentiment": "neutral"
   }
  ],
  "breaking": {
-  "title": "Crudo cae ~3%: Brent bajo US$90 y WTI bajo US$80",
-  "detail": "Oilprice.com reporta una caída marcada del crudo esta semana, con Brent por debajo de US$90/bbl y WTI por debajo de US$80/bbl, ante reportes de mayores exportaciones desde Medio Oriente. En la cotización publicada en esa página, Brent bajaba 3.14% (US$87.35) y WTI 3.24% (US$79.26).",
-  "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Slide-as-Markets-Bet-on-a-Middle-East-Supply-Recovery.html"
+  "title": "Crudo se desploma casi 6%: Brent baja a ~US$85, minimo desde agosto",
+  "detail": "Segun FXStreet (analisis del 11 dic 2026), el Brent cayo cerca de 6% hasta unos US$85 por barril, su nivel mas bajo desde agosto, por noticias de que volumenes récord de crudo estan transitando por el Golfo Persico. El articulo cita ademas que la AIE preve un excedente de oferta de 2.5 millones de barriles diarios en 2027 y que el Brent podria moverse en un rango de US$80-90 hacia fin de año.",
+  "url": "https://www.fxstreet.com/analysis/the-oil-price-saves-the-day-202612111444"
  }
 }
