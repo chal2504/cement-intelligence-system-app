@@ -1,35 +1,31 @@
 {
- "updated": "2026-12-12",
- "updatedLabel": "12 dic 2026",
+ "updated": "2026-12-15",
+ "updatedLabel": "15 dic 2026",
  "indicators": [
   {
    "label": "Brent",
-   "value": "US$84.80/bbl",
-   "delta": "▼ 6.0% dia",
-   "sentiment": "favorable"
+   "value": "US$84.68/bbl",
+   "delta": "≈",
+   "sentiment": "neutral"
   },
   {
    "label": "WTI",
-   "value": "US$76.95/bbl",
-   "delta": "▼ 6.1% dia",
-   "sentiment": "favorable"
+   "value": "US$77.55/bbl",
+   "delta": "≈",
+   "sentiment": "neutral"
   },
   {
    "label": "Flete BDI",
-   "value": "3,247",
-   "delta": "▼ 0.8% dia",
+   "value": "3,239",
+   "delta": "▼ 0.3% dia",
    "sentiment": "favorable"
   },
   {
    "label": "USD/DOP",
-   "value": "61.89",
+   "value": "61.92",
    "delta": "≈",
    "sentiment": "neutral"
   }
  ],
- "breaking": {
-  "title": "Crudo se desploma ~6%: Brent cae a ~US$85, minimo desde agosto",
-  "detail": "Segun FXStreet (11 dic 2026), el Brent cayo cerca de 6% hasta unos US$85 por barril, su nivel mas bajo desde agosto, por noticias de volumenes record de crudo transitando el Golfo Persico. El articulo tambien cita que la AIE preve un excedente de oferta de 2.5 millones de barriles diarios para 2027.",
-  "url": "https://www.fxstreet.com/analysis/the-oil-price-saves-the-day-202612111444"
- }
+ "breaking": null
 }
