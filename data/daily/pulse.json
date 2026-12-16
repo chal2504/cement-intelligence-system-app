@@ -4,28 +4,32 @@
  "indicators": [
   {
    "label": "Brent",
-   "value": "US$83.88/bbl",
-   "delta": "▲ 0.9% dia",
+   "value": "US$85.57/bbl",
+   "delta": "▲ 2.9% dia",
    "sentiment": "adverse"
   },
   {
    "label": "WTI",
-   "value": "US$75.50/bbl",
-   "delta": "≈",
-   "sentiment": "neutral"
+   "value": "US$77.90/bbl",
+   "delta": "▲ 2.4% dia",
+   "sentiment": "adverse"
   },
   {
    "label": "Flete BDI",
-   "value": "3,223",
-   "delta": "▼ 0.5% dia",
+   "value": "3,193",
+   "delta": "▼ 0.9% dia",
    "sentiment": "favorable"
   },
   {
    "label": "USD/DOP",
-   "value": "61.92",
+   "value": "61.80",
    "delta": "≈",
    "sentiment": "neutral"
   }
  ],
- "breaking": null
+ "breaking": {
+  "title": "Petróleo rebota tras ataques a petroleros en Medio Oriente",
+  "detail": "FXStreet reporta que el WTI sube más de 3% este miércoles por nuevos ataques a petroleros en Medio Oriente, además de una caída inesperada de los inventarios de crudo de EE. UU. Según la fuente, el WTI ronda los US$78 por barril, cerca de mínimos de cuatro meses. Los precios de arriba (oilprice.com, con retraso de 11 minutos) muestran un alza del WTI de 2.4%.",
+  "url": "https://fxstreet.com/news/wti-jumps-over-3-on-middle-east-tanker-attacks-us-crude-inventories-fall-202612161806"
+ }
 }
