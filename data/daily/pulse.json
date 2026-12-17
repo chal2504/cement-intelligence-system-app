@@ -4,14 +4,14 @@
  "indicators": [
   {
    "label": "Brent",
-   "value": "US$87.75/bbl",
-   "delta": "▲ 1.8% dia",
+   "value": "US$88.99/bbl",
+   "delta": "▲ 3.3% dia",
    "sentiment": "adverse"
   },
   {
    "label": "WTI",
-   "value": "US$79.85/bbl",
-   "delta": "▲ 1.9% dia",
+   "value": "US$81.09/bbl",
+   "delta": "▲ 3.5% dia",
    "sentiment": "adverse"
   },
   {
@@ -27,5 +27,9 @@
    "sentiment": "neutral"
   }
  ],
- "breaking": null
+ "breaking": {
+  "title": "Crudo se dispara más de 3% tras ataques a buques tanque en el Golfo",
+  "detail": "FinanceFeeds reporta que el Brent de febrero cotizaba cerca de US$88.83 el barril (+3.1%) y el WTI en US$81.03 (+3.4%), tras ataques con drones a buques tanque cerca de Fujairah y Basora y una caída inesperada de los inventarios de crudo de EE.UU. Actualizado el 17 de diciembre de 2026.",
+  "url": "https://financefeeds.com/oil-price-today-brent-89-thursday-tankers-hit-near-fujairah-basra-bull-93-bear-83/"
+ }
 }
