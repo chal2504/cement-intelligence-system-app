@@ -1,23 +1,23 @@
 {
- "updated": "2026-12-16",
- "updatedLabel": "16 dic 2026",
+ "updated": "2026-12-17",
+ "updatedLabel": "17 dic 2026",
  "indicators": [
   {
    "label": "Brent",
-   "value": "US$85.57/bbl",
-   "delta": "▲ 2.9% dia",
+   "value": "US$87.75/bbl",
+   "delta": "▲ 1.8% dia",
    "sentiment": "adverse"
   },
   {
    "label": "WTI",
-   "value": "US$77.90/bbl",
-   "delta": "▲ 2.4% dia",
+   "value": "US$79.85/bbl",
+   "delta": "▲ 1.9% dia",
    "sentiment": "adverse"
   },
   {
    "label": "Flete BDI",
-   "value": "3,193",
-   "delta": "▼ 0.9% dia",
+   "value": "3,173",
+   "delta": "▼ 0.6% dia",
    "sentiment": "favorable"
   },
   {
@@ -27,9 +27,5 @@
    "sentiment": "neutral"
   }
  ],
- "breaking": {
-  "title": "Crudo rebota: WTI sube más de 3% por ataques a petroleros en Medio Oriente",
-  "detail": "Según FXStreet (16 dic 2026), el WTI sube más de 3% este miércoles por nuevos ataques a petroleros en Medio Oriente, que devuelven algo de prima de riesgo geopolítico, y por una caída inesperada de los inventarios de crudo de EE. UU. Al momento de la nota, el WTI cotizaba cerca de US$78 por barril, cerca de mínimos de cuatro meses.",
-  "url": "https://fxstreet.com/news/wti-jumps-over-3-on-middle-east-tanker-attacks-us-crude-inventories-fall-202612161806"
- }
+ "breaking": null
 }
