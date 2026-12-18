@@ -1,23 +1,23 @@
 {
- "updated": "2026-12-17",
- "updatedLabel": "17 dic 2026",
+ "updated": "2026-12-18",
+ "updatedLabel": "18 dic 2026",
  "indicators": [
   {
    "label": "Brent",
-   "value": "US$88.99/bbl",
-   "delta": "▲ 3.3% dia",
-   "sentiment": "adverse"
+   "value": "US$87.15/bbl",
+   "delta": "▼ 2.8% dia",
+   "sentiment": "favorable"
   },
   {
    "label": "WTI",
-   "value": "US$81.09/bbl",
-   "delta": "▲ 3.5% dia",
-   "sentiment": "adverse"
+   "value": "US$80.18/bbl",
+   "delta": "▼ 1.6% dia",
+   "sentiment": "favorable"
   },
   {
    "label": "Flete BDI",
-   "value": "3,173",
-   "delta": "▼ 0.6% dia",
+   "value": "3,193",
+   "delta": "▼ 0.9% dia",
    "sentiment": "favorable"
   },
   {
@@ -27,9 +27,5 @@
    "sentiment": "neutral"
   }
  ],
- "breaking": {
-  "title": "Crudo al alza por nuevos ataques a petroleros cerca del Estrecho de Ormuz",
-  "detail": "Según Reuters, citado por Sunday Guardian, el Brent subió unos US$1.57 (cerca de 2%) a US$87.75 por barril a las 07:33 GMT del jueves 17 dic, y el WTI ganó US$1.51 hasta US$79.85. El alza se debe a nuevos ataques a buques comerciales en Medio Oriente. Goldman Sachs elevó su pronóstico del Brent para diciembre a US$105 desde US$90.",
-  "url": "https://sundayguardianlive.com/world/brent-crude-oil-price-today-17-december-2026-brent-crude-nears-88-after-fresh-tanker-attacks-in-the-strait-of-hormuz-will-prices-cross-100-per-barrel-check-goldman-sachs-latest-forecast-337370/"
- }
+ "breaking": null
 }
