@@ -4,25 +4,25 @@
  "indicators": [
   {
    "label": "Brent",
-   "value": "US$87.15/bbl",
-   "delta": "▼ 2.8% dia",
-   "sentiment": "favorable"
+   "value": "US$89.66/bbl (cierre 17 dic)",
+   "delta": "▲ 4.0% dia",
+   "sentiment": "adverse"
   },
   {
    "label": "WTI",
-   "value": "US$80.18/bbl",
-   "delta": "▼ 1.6% dia",
-   "sentiment": "favorable"
+   "value": "US$81.51/bbl (cierre 17 dic)",
+   "delta": "▲ 4.1% dia",
+   "sentiment": "adverse"
   },
   {
    "label": "Flete BDI",
-   "value": "3,193",
+   "value": "3,193 (16 dic)",
    "delta": "▼ 0.9% dia",
    "sentiment": "favorable"
   },
   {
    "label": "USD/DOP",
-   "value": "61.80",
+   "value": "61.80 (16 dic)",
    "delta": "≈",
    "sentiment": "neutral"
   }
