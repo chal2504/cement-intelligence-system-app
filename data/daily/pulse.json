@@ -5,14 +5,14 @@
   {
    "label": "Brent",
    "value": "US$90.29/bbl",
-   "delta": "▲ 0.3% dia",
-   "sentiment": "adverse"
+   "delta": "≈",
+   "sentiment": "neutral"
   },
   {
    "label": "WTI",
    "value": "US$82.02/bbl",
-   "delta": "▲ 0.9% dia",
-   "sentiment": "adverse"
+   "delta": "≈",
+   "sentiment": "neutral"
   },
   {
    "label": "Flete BDI",
