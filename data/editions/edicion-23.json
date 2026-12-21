@@ -1,0 +1,862 @@
+{
+  "meta": {
+    "edition": 23,
+    "week": "21-27 dic 2026",
+    "dates": "21-27 dic 2026",
+    "timestamp": "2026-12-21"
+  },
+  "hero": {
+    "eyebrow": "Informe de inteligencia - No es noticias, es interpretacion",
+    "title": "El crudo rebota por riesgo en Medio Oriente mientras los fletes graneleros ceden: la energia sigue siendo el costo dominante",
+    "lede": "Brent cotiza cerca de US$90/bbl (21-dic), con un rebote de alrededor de 6% en la semana segun reportes de mercado. El diesel retail de EE.UU. sigue 39% sobre el ano anterior. El BDI cae 2.1% en la semana al 18-dic, lo que alivia el flete. Esta edicion solo incluye datos verificados: precios de clinker, petcoke, carbon, SCM y movimientos de competencia no pudieron confirmarse con fuente real y se marcan n/d u omiten.",
+    "stamp": "Datos al 21-dic-2026 (fletes al 18-dic; diesel EIA semana del 14-dic; Henry Hub 20-dic). Las cifras marcadas EST son estimaciones trianguladas, no precios cotizados; en esta edicion no hay cifras EST publicadas por falta de insumos verificados. Metodologia y fuentes en la columna 'reference' de cada fila."
+  },
+  "executiveSummary": [
+    {
+      "title": "Brent y WTI rebotan cerca de US$90 y US$82",
+      "category": "cost",
+      "categoryLabel": "Costo",
+      "description": "Brent ~US$90.29 y WTI ~US$82.02 el 21-dic, tras un alza semanal cercana a 6% por ataques a buques y riesgo de suministro en Medio Oriente. Presiona combustibles y fletes."
+    },
+    {
+      "title": "Diesel EE.UU. baja en la semana pero sigue 39% sobre el ano previo",
+      "category": "cost",
+      "categoryLabel": "Costo",
+      "description": "EIA: US$5.015/gal (14-dic), 27.1 centavos menos que la semana anterior. Afecta el costo de transporte terrestre y logistica de despacho."
+    },
+    {
+      "title": "Fletes secos ceden: BDI -2.1% en la semana",
+      "category": "cost",
+      "categoryLabel": "Costo",
+      "description": "BDI en 3,172 puntos (18-dic) tras siete sesiones a la baja; Panamax -5.8% semanal. Favorable para el costo de importar clinker y cemento a granel."
+    },
+    {
+      "title": "Supramax, el segmento mas relevante para cemento, sigue alto",
+      "category": "cost",
+      "categoryLabel": "Costo",
+      "description": "El BSI toco su nivel mas alto desde julio de 2022 el 14-dic y cerro en 1,908 puntos el 18-dic. Sigue siendo un flete firme aunque en retroceso."
+    },
+    {
+      "title": "Peso dominicano se aprecia frente al dolar en la semana",
+      "category": "cost",
+      "categoryLabel": "Costo",
+      "description": "Tasa BCRD de compra RD$60.67 (cierre 18-dic) frente a RD$61.58 del 15-dic. Alivia el costo en pesos de las importaciones de Domicem."
+    },
+    {
+      "title": "Lira turca sigue debilitandose: USD/TRY 51.44",
+      "category": "competition",
+      "categoryLabel": "Competencia",
+      "description": "La lira se ha debilitado 20.33% en 12 meses. Lectura propia (EST): mantiene competitivos a los exportadores turcos en USD, sin precio FOB verificado esta semana."
+    },
+    {
+      "title": "Competencia y movimientos de importadores: sin hechos verificables esta semana",
+      "category": "competition",
+      "categoryLabel": "Competencia",
+      "description": "No se pudo verificar con fuente real ningun movimiento de importadores, licencias ni disputas CET/CARICOM; se omiten por regla de veracidad."
+    },
+    {
+      "title": "Perspectiva 2027 de crudo mas bajo podria aliviar costos",
+      "category": "opportunity",
+      "categoryLabel": "Oportunidad",
+      "description": "Fitch espera Brent promedio de US$80 en 2027 frente a US$90 en 2026, segun un reporte de mercado. Es un pronostico, no un hecho, y depende de que se sostenga la recuperacion de exportaciones del Golfo."
+    }
+  ],
+  "risks": {
+    "critical": [
+      {
+        "title": "Volatilidad del crudo por Medio Oriente",
+        "description": "Ataques a buques cisterna y a infraestructura reportados en la semana elevan el riesgo de alza en combustibles y fletes."
+      },
+      {
+        "title": "Diesel retail alto frente a hace un ano",
+        "description": "US$5.015/gal (EIA, 14-dic), +39% interanual, mantiene alto el costo de transporte y de operacion."
+      }
+    ],
+    "emerging": [
+      {
+        "title": "Firmeza del flete Supramax",
+        "description": "El BSI estuvo en maximos desde julio 2022 el 14-dic; un repunte afectaria el flete de clinker y cemento a granel (analisis propio)."
+      },
+      {
+        "title": "Vacio de informacion de precios de clinker y SCM",
+        "description": "No hay cotizacion verificada de clinker FOB Turquia ni de SCM esta semana; la toma de decisiones de compra requiere cotizaciones directas."
+      }
+    ],
+    "opportunities": [
+      {
+        "title": "Fletes secos a la baja en cierre de ano",
+        "description": "BDI y Panamax retroceden; ventana potencial para fijar fletes (analisis propio, validar con brokers)."
+      },
+      {
+        "title": "Pronosticos de crudo mas bajo en 2027",
+        "description": "Fitch y otros anticipan un promedio menor en 2027; a validar antes de ajustar presupuestos."
+      }
+    ]
+  },
+  "priceBoard": [
+    {
+      "group": "Clinker & cemento",
+      "indicator": "Clinker FOB Turquia",
+      "value": "n/d",
+      "numeric": null,
+      "est": false,
+      "week": {
+        "dir": "nd",
+        "sentiment": "neutral",
+        "label": "n/d"
+      },
+      "month": {
+        "dir": "nd",
+        "sentiment": "neutral",
+        "label": "n/d"
+      },
+      "year": {
+        "dir": "nd",
+        "sentiment": "neutral",
+        "label": "n/d"
+      },
+      "reference": "Sin cotizacion verificada esta semana (S&P/Argus requieren suscripcion)"
+    },
+    {
+      "group": "Clinker & cemento",
+      "indicator": "Cemento granel FOB Turquia",
+      "value": "n/d",
+      "numeric": null,
+      "est": false,
+      "week": {
+        "dir": "nd",
+        "sentiment": "neutral",
+        "label": "n/d"
+      },
+      "month": {
+        "dir": "nd",
+        "sentiment": "neutral",
+        "label": "n/d"
+      },
+      "year": {
+        "dir": "nd",
+        "sentiment": "neutral",
+        "label": "n/d"
+      },
+      "reference": "Sin cotizacion verificada esta semana"
+    },
+    {
+      "group": "Clinker & cemento",
+      "indicator": "Clinker CIF Caribe (EST)",
+      "value": "n/d",
+      "numeric": null,
+      "est": true,
+      "week": {
+        "dir": "nd",
+        "sentiment": "neutral",
+        "label": "n/d"
+      },
+      "month": {
+        "dir": "nd",
+        "sentiment": "neutral",
+        "label": "n/d"
+      },
+      "year": {
+        "dir": "nd",
+        "sentiment": "neutral",
+        "label": "n/d"
+      },
+      "reference": "No se triangula: faltan FOB verificado de origen y flete por ruta"
+    },
+    {
+      "group": "Combustibles",
+      "indicator": "Petcoke FOB USGC (EST)",
+      "value": "n/d",
+      "numeric": null,
+      "est": true,
+      "week": {
+        "dir": "nd",
+        "sentiment": "neutral",
+        "label": "n/d"
+      },
+      "month": {
+        "dir": "nd",
+        "sentiment": "neutral",
+        "label": "n/d"
+      },
+      "year": {
+        "dir": "nd",
+        "sentiment": "neutral",
+        "label": "n/d"
+      },
+      "reference": "Sin dato verificado esta semana"
+    },
+    {
+      "group": "Combustibles",
+      "indicator": "Carbon API2",
+      "value": "n/d",
+      "numeric": null,
+      "est": false,
+      "week": {
+        "dir": "nd",
+        "sentiment": "neutral",
+        "label": "n/d"
+      },
+      "month": {
+        "dir": "nd",
+        "sentiment": "neutral",
+        "label": "n/d"
+      },
+      "year": {
+        "dir": "nd",
+        "sentiment": "neutral",
+        "label": "n/d"
+      },
+      "reference": "Sin dato verificado esta semana"
+    },
+    {
+      "group": "Combustibles",
+      "indicator": "Gas Henry Hub",
+      "value": "US$3.53/MMBtu",
+      "numeric": 3.53,
+      "est": false,
+      "week": {
+        "dir": "nd",
+        "sentiment": "neutral",
+        "label": "n/d"
+      },
+      "month": {
+        "dir": "nd",
+        "sentiment": "neutral",
+        "label": "n/d"
+      },
+      "year": {
+        "dir": "nd",
+        "sentiment": "neutral",
+        "label": "n/d"
+      },
+      "reference": "Futuro front-month NYMEX, onevalor.com, 20-dic-2026"
+    },
+    {
+      "group": "Combustibles",
+      "indicator": "Diesel retail EE.UU. (EIA)",
+      "value": "US$5.015/gal",
+      "numeric": 5.015,
+      "est": false,
+      "week": {
+        "dir": "down",
+        "sentiment": "favorable",
+        "label": "▼ 5.1%"
+      },
+      "month": {
+        "dir": "nd",
+        "sentiment": "neutral",
+        "label": "n/d"
+      },
+      "year": {
+        "dir": "up",
+        "sentiment": "adverse",
+        "label": "▲ 39%"
+      },
+      "reference": "EIA semanal, semana del 14-dic-2026 (via CCJ Digital, Kadoa); anterior US$5.286 el 7-dic"
+    },
+    {
+      "group": "SCM (materiales cementantes suplementarios)",
+      "indicator": "Fly ash (EST)",
+      "value": "n/d",
+      "numeric": null,
+      "est": true,
+      "week": {
+        "dir": "nd",
+        "sentiment": "neutral",
+        "label": "n/d"
+      },
+      "month": {
+        "dir": "nd",
+        "sentiment": "neutral",
+        "label": "n/d"
+      },
+      "year": {
+        "dir": "nd",
+        "sentiment": "neutral",
+        "label": "n/d"
+      },
+      "reference": "Sin dato verificado esta semana"
+    },
+    {
+      "group": "SCM (materiales cementantes suplementarios)",
+      "indicator": "Escoria GGBFS (EST)",
+      "value": "n/d",
+      "numeric": null,
+      "est": true,
+      "week": {
+        "dir": "nd",
+        "sentiment": "neutral",
+        "label": "n/d"
+      },
+      "month": {
+        "dir": "nd",
+        "sentiment": "neutral",
+        "label": "n/d"
+      },
+      "year": {
+        "dir": "nd",
+        "sentiment": "neutral",
+        "label": "n/d"
+      },
+      "reference": "Sin dato verificado esta semana"
+    },
+    {
+      "group": "Fletes maritimos",
+      "indicator": "Baltic Dry Index (BDI, puntos)",
+      "value": "3,172 pts",
+      "numeric": 3172,
+      "est": false,
+      "week": {
+        "dir": "down",
+        "sentiment": "favorable",
+        "label": "▼ 2.1%"
+      },
+      "month": {
+        "dir": "nd",
+        "sentiment": "neutral",
+        "label": "n/d"
+      },
+      "year": {
+        "dir": "nd",
+        "sentiment": "neutral",
+        "label": "n/d"
+      },
+      "reference": "Baird Maritime / Baltic Exchange, 18-dic-2026"
+    },
+    {
+      "group": "Fletes maritimos",
+      "indicator": "Handysize BHSI",
+      "value": "1,156 pts (~US$20,810/dia)",
+      "numeric": 20810,
+      "est": false,
+      "week": {
+        "dir": "nd",
+        "sentiment": "neutral",
+        "label": "n/d"
+      },
+      "month": {
+        "dir": "nd",
+        "sentiment": "neutral",
+        "label": "n/d"
+      },
+      "year": {
+        "dir": "nd",
+        "sentiment": "neutral",
+        "label": "n/d"
+      },
+      "reference": "handybulk.com, ultimo dato listado sin fecha explicita (aprox. mediados de dic-2026); verificar con Baltic Exchange"
+    },
+    {
+      "group": "Fletes maritimos",
+      "indicator": "Supramax BSI",
+      "value": "1,908 pts (US$/dia n/d)",
+      "numeric": 1908,
+      "est": false,
+      "week": {
+        "dir": "down",
+        "sentiment": "favorable",
+        "label": "▼ 2.2%"
+      },
+      "month": {
+        "dir": "nd",
+        "sentiment": "neutral",
+        "label": "n/d"
+      },
+      "year": {
+        "dir": "nd",
+        "sentiment": "neutral",
+        "label": "n/d"
+      },
+      "reference": "Baird Maritime / Baltic Exchange, 18-dic-2026; el BSI toco maximo desde jul-2022 el 14-dic"
+    },
+    {
+      "group": "Fletes maritimos",
+      "indicator": "Panamax BPI",
+      "value": "US$20,597/dia (2,289 pts)",
+      "numeric": 20597,
+      "est": false,
+      "week": {
+        "dir": "down",
+        "sentiment": "favorable",
+        "label": "▼ 5.8%"
+      },
+      "month": {
+        "dir": "nd",
+        "sentiment": "neutral",
+        "label": "n/d"
+      },
+      "year": {
+        "dir": "nd",
+        "sentiment": "neutral",
+        "label": "n/d"
+      },
+      "reference": "Baird Maritime / Baltic Exchange, 18-dic-2026"
+    },
+    {
+      "group": "Macro & divisas",
+      "indicator": "Brent",
+      "value": "US$90.29/bbl",
+      "numeric": 90.29,
+      "est": false,
+      "week": {
+        "dir": "up",
+        "sentiment": "adverse",
+        "label": "▲ ~6%"
+      },
+      "month": {
+        "dir": "nd",
+        "sentiment": "neutral",
+        "label": "n/d"
+      },
+      "year": {
+        "dir": "nd",
+        "sentiment": "neutral",
+        "label": "n/d"
+      },
+      "reference": "OilPriceAPI 21-dic-2026 15:49 UTC; variacion semanal aproximada segun Eastern Herald 21-dic"
+    },
+    {
+      "group": "Macro & divisas",
+      "indicator": "WTI",
+      "value": "US$82.02/bbl",
+      "numeric": 82.02,
+      "est": false,
+      "week": {
+        "dir": "up",
+        "sentiment": "adverse",
+        "label": "▲ ~6%"
+      },
+      "month": {
+        "dir": "nd",
+        "sentiment": "neutral",
+        "label": "n/d"
+      },
+      "year": {
+        "dir": "nd",
+        "sentiment": "neutral",
+        "label": "n/d"
+      },
+      "reference": "OilPriceAPI 21-dic-2026 15:49 UTC; variacion semanal aproximada segun Eastern Herald 21-dic"
+    },
+    {
+      "group": "Macro & divisas",
+      "indicator": "USD/TRY",
+      "value": "51.44",
+      "numeric": 51.4419,
+      "est": false,
+      "week": {
+        "dir": "up",
+        "sentiment": "neutral",
+        "label": "▲ ~0.6%"
+      },
+      "month": {
+        "dir": "up",
+        "sentiment": "neutral",
+        "label": "▲ 1.7%"
+      },
+      "year": {
+        "dir": "up",
+        "sentiment": "neutral",
+        "label": "▲ 20.3%"
+      },
+      "reference": "Trading Economics 21-dic-2026; semana vs cierre 13-dic 51.1467 (Twelve Data), calculo propio"
+    },
+    {
+      "group": "Macro & divisas",
+      "indicator": "USD/COP (TRM)",
+      "value": "COP 3,445.69",
+      "numeric": 3445.69,
+      "est": false,
+      "week": {
+        "dir": "down",
+        "sentiment": "neutral",
+        "label": "▼ 1.6%"
+      },
+      "month": {
+        "dir": "down",
+        "sentiment": "neutral",
+        "label": "▼ 1.4%"
+      },
+      "year": {
+        "dir": "down",
+        "sentiment": "neutral",
+        "label": "▼ 9.1% (en 2026)"
+      },
+      "reference": "Superfinanciera / Teleantioquia y Minuto30, 21-dic-2026; semana vs TRM 15-dic 3,502.50 (calculo propio)"
+    },
+    {
+      "group": "Macro & divisas",
+      "indicator": "USD/DOP (BCRD compra)",
+      "value": "RD$60.67",
+      "numeric": 60.67,
+      "est": false,
+      "week": {
+        "dir": "down",
+        "sentiment": "favorable",
+        "label": "▼ 1.5%"
+      },
+      "month": {
+        "dir": "nd",
+        "sentiment": "neutral",
+        "label": "n/d"
+      },
+      "year": {
+        "dir": "nd",
+        "sentiment": "neutral",
+        "label": "n/d"
+      },
+      "reference": "Tasa de referencia BCRD, cierre 18-dic-2026 (Acento/Remolacha); vs RD$61.58 del 15-dic (calculo propio). Infobae/Dow Jones reporta 60.61 al cierre del 21-dic"
+    }
+  ],
+  "landedCostChart": {
+    "origins": [],
+    "note": "Sin FOB ni fletes por ruta verificados esta semana; no se publica costo puesto (landed cost) para evitar cifras sin respaldo."
+  },
+  "boardBox": {
+    "argosPR": "Sin datos verificados de clinker, cemento FOB ni petcoke esta semana. Las unicas senales firmes son diesel EE.UU. alto (US$5.015/gal) y fletes secos a la baja (BDI -2.1% semanal). Lectura propia: validar cotizaciones directas antes de cerrar compras de fin de ano.",
+    "domicem": "El peso dominicano se aprecio frente al dolar en la semana segun la tasa BCRD, lo que alivia el costo en pesos de importar. No se verificaron movimientos de competidores en RD ni datos de exportacion a EE.UU. esta semana.",
+    "questions": [
+      "Que cotizaciones de clinker y cemento a granel (FOB origen y CIF Caribe) tenemos directamente de proveedores para el 1T-2027?",
+      "Conviene fijar fletes Supramax/Handysize ahora mientras el BDI retrocede, o esperar?",
+      "Que fuente suscrita (S&P/Argus/Kpler) usaremos para verificar los precios de la proxima edicion?"
+    ]
+  },
+  "sections": [
+    {
+      "id": "s2",
+      "num": 2,
+      "title": "Materias primas",
+      "subtitle": "Clinker y cemento: sin cotizacion verificada",
+      "subsections": [
+        {
+          "title": "Clinker FOB Turquia",
+          "content": "No se obtuvo cotizacion verificada esta semana.",
+          "why": "Caribe: el precio FOB es base del costo puesto; requiere cotizacion directa o S&P/Argus."
+        },
+        {
+          "title": "Cemento granel FOB Turquia",
+          "content": "Sin dato verificado esta semana.",
+          "why": "Caribe: referencia para importacion de cemento terminado a RD y PR."
+        },
+        {
+          "title": "Clinker CIF Caribe (EST)",
+          "content": "No se triangula por falta de FOB y flete por ruta verificados.",
+          "why": "Caribe: se retomara cuando existan insumos con fuente."
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "num": 3,
+      "title": "Combustibles",
+      "subtitle": "Crudo al alza, diesel alto",
+      "subsections": [
+        {
+          "title": "Petcoke y carbon",
+          "content": "Sin precios verificados de petcoke FOB USGC ni carbon API2 esta semana.",
+          "why": "Caribe: combustible clave para cementeras; dato pendiente."
+        },
+        {
+          "title": "Gas Henry Hub",
+          "content": "Futuro front-month en US$3.53/MMBtu al 20-dic (onevalor.com).",
+          "why": "Caribe: referencia de energia para EE.UU./Golfo; sin comparativo verificado."
+        },
+        {
+          "title": "Diesel retail EE.UU.",
+          "content": "US$5.015/gal (EIA, 14-dic), 27.1 centavos menos que el 7-dic. EIA proyecta US$4.66/gal en promedio para 2027 segun su STEO de dic-2026.",
+          "why": "Caribe: el costo del transporte terrestre sigue elevado frente al ano previo (+39%)."
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "num": 4,
+      "title": "Fletes maritimos",
+      "subtitle": "Dry bulk a la baja en la semana",
+      "subsections": [
+        {
+          "title": "BDI",
+          "content": "3,172 puntos el 18-dic, -2.1% semanal y siete sesiones seguidas a la baja (Baird Maritime).",
+          "why": "Caribe: contexto favorable para el costo de flete."
+        },
+        {
+          "title": "Supramax y Handysize",
+          "content": "BSI en 1,908 puntos (18-dic), -2.2% semanal; tocó maximo desde julio 2022 el 14-dic. BHSI en 1,156 puntos (fecha aproximada).",
+          "why": "Caribe: son los buques tipicos de clinker y cemento; el flete sigue firme en terminos historicos."
+        },
+        {
+          "title": "Panamax",
+          "content": "BPI en 2,289 puntos (18-dic) con ingresos de US$20,597/dia, -5.8% semanal.",
+          "why": "Caribe: relevante para cargas grandes desde origenes lejanos."
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "num": 5,
+      "title": "Importaciones",
+      "subtitle": "Divisas de origen y destino",
+      "subsections": [
+        {
+          "title": "Colombia",
+          "content": "TRM COP 3,445.69 el 21-dic, la mas baja en un mes y -9.1% en 2026.",
+          "why": "Caribe: peso colombiano fuerte encarece en USD los costos locales del exportador (estimacion propia)."
+        },
+        {
+          "title": "Turquia",
+          "content": "USD/TRY en 51.44 (21-dic), lira -20.33% interanual.",
+          "why": "Caribe: mantiene competitivos a los exportadores turcos (estimacion propia); sin FOB verificado."
+        },
+        {
+          "title": "Republica Dominicana",
+          "content": "BCRD reporta compra RD$60.67 y venta RD$61.18 al cierre del 18-dic.",
+          "why": "Caribe: peso mas fuerte vs. 15-dic reduce costo en DOP de importar."
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "num": 6,
+      "title": "SCM",
+      "subtitle": "Sin datos verificados",
+      "subsections": [
+        {
+          "title": "Fly ash",
+          "content": "Sin precio verificado esta semana.",
+          "why": "Caribe: insumo de sustitucion de clinker; dato EST pendiente."
+        },
+        {
+          "title": "Escoria GGBFS",
+          "content": "Sin precio verificado esta semana.",
+          "why": "Caribe: ruta de importacion depende de flete y disponibilidad."
+        },
+        {
+          "title": "ASTM / PLC",
+          "content": "No se verifico novedad normativa esta semana.",
+          "why": "Caribe: revisar adopcion de cementos con caliza como palanca de costo."
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "num": 7,
+      "title": "Competencia",
+      "subtitle": "Sin movimientos verificados",
+      "subsections": [
+        {
+          "title": "Importadores y entrantes en el Caribe",
+          "content": "No se confirmo con fuente real ningun movimiento de importadores (Rock Hard, The Buying House, etc.) esta semana.",
+          "why": "Caribe: se omite para no presentar rumores como hechos."
+        },
+        {
+          "title": "Empresas globales",
+          "content": "No se verifico noticia de Cemex, Titan America, Heidelberg o Holcim/Amrize esta semana.",
+          "why": "Caribe: seguimiento pendiente en la proxima edicion."
+        },
+        {
+          "title": "EE.UU. importacion/exportacion",
+          "content": "Sin dato verificado sobre aranceles, antidumping ni terminales de Florida/Golfo.",
+          "why": "Caribe: relevante para el plan de exportacion de Domicem; requiere busqueda dedicada."
+        }
+      ]
+    },
+    {
+      "id": "s8",
+      "num": 8,
+      "title": "Caribe",
+      "subtitle": "Divisas y costos como unica senal verificada",
+      "subsections": [
+        {
+          "title": "Republica Dominicana",
+          "content": "Dow Jones reporta cierre de RD$60.61 por dolar el 21-dic; BCRD publica referencia de RD$60.67 compra.",
+          "why": "Caribe: el tipo de cambio es clave para el costo de importacion de Domicem."
+        },
+        {
+          "title": "Puerto Rico",
+          "content": "Sin dato verificado de mercado local esta semana.",
+          "why": "Caribe: el diesel EE.UU. alto presiona la logistica (estimacion propia)."
+        },
+        {
+          "title": "Otros mercados (Jamaica, Guyana, Barbados, Trinidad, Haiti)",
+          "content": "Sin noticias verificadas esta semana.",
+          "why": "Caribe: pendiente."
+        }
+      ]
+    },
+    {
+      "id": "s9",
+      "num": 9,
+      "title": "Construccion",
+      "subtitle": "Sin datos verificados",
+      "subsections": [
+        {
+          "title": "Puerto Rico",
+          "content": "No se verifico noticia de proyectos o demanda esta semana.",
+          "why": "Caribe: demanda a validar con despachos propios."
+        },
+        {
+          "title": "Republica Dominicana",
+          "content": "Sin dato verificado de construccion esta semana.",
+          "why": "Caribe: pendiente."
+        },
+        {
+          "title": "Guyana, Barbados, Bahamas, Surinam, Trinidad, Haiti",
+          "content": "Sin dato verificado esta semana.",
+          "why": "Caribe: ampliar monitoreo en proxima edicion."
+        }
+      ]
+    },
+    {
+      "id": "s10",
+      "num": 10,
+      "title": "Regulacion",
+      "subtitle": "Sin novedades verificadas",
+      "subsections": [
+        {
+          "title": "CBAM",
+          "content": "No se verifico novedad esta semana.",
+          "why": "Caribe: impacto directo bajo para importaciones a RD/PR; seguimiento."
+        },
+        {
+          "title": "Aranceles EE.UU. y antidumping",
+          "content": "No se verifico novedad sobre Seccion 232/301 ni antidumping/CVD en cemento o clinker.",
+          "why": "Caribe: clave para exportaciones de Domicem a EE.UU."
+        },
+        {
+          "title": "CARICOM / CET",
+          "content": "Sin disputa verificada esta semana.",
+          "why": "Caribe: pendiente."
+        }
+      ]
+    },
+    {
+      "id": "s11",
+      "num": 11,
+      "title": "Finanzas",
+      "subtitle": "Divisas y energia",
+      "subsections": [
+        {
+          "title": "Peso colombiano",
+          "content": "TRM COP 3,445.69 (21-dic), -1.4% frente al 1-dic.",
+          "why": "Caribe: referencia de costos de origen Colombia."
+        },
+        {
+          "title": "Lira turca",
+          "content": "USD/TRY 51.4419 (21-dic), +1.68% en el mes.",
+          "why": "Caribe: depreciacion gradual; sin precio FOB para cruzar."
+        },
+        {
+          "title": "Pronostico de crudo",
+          "content": "Fitch espera Brent promedio de US$80 en 2027 y US$90 en 2026 (reporte Eastern Herald, 21-dic).",
+          "why": "Caribe: pronostico, no hecho; util como escenario de presupuesto."
+        }
+      ]
+    },
+    {
+      "id": "s12",
+      "num": 12,
+      "title": "ESG",
+      "subtitle": "Sin novedades verificadas",
+      "subsections": [
+        {
+          "title": "Descarbonizacion",
+          "content": "No se verifico noticia esta semana.",
+          "why": "Caribe: pendiente."
+        },
+        {
+          "title": "CBAM y huella",
+          "content": "Sin dato verificado esta semana.",
+          "why": "Caribe: seguimiento."
+        },
+        {
+          "title": "Combustibles alternos",
+          "content": "Sin dato verificado esta semana.",
+          "why": "Caribe: relevante dado el nivel de precios de combustibles fosiles."
+        }
+      ]
+    },
+    {
+      "id": "s13",
+      "num": 13,
+      "title": "Tecnologia",
+      "subtitle": "Sin novedades verificadas",
+      "subsections": [
+        {
+          "title": "Cementos con caliza (PLC)",
+          "content": "No se verifico novedad esta semana.",
+          "why": "Caribe: palanca potencial de reduccion de clinker."
+        },
+        {
+          "title": "Digitalizacion logistica",
+          "content": "Sin dato verificado esta semana.",
+          "why": "Caribe: pendiente."
+        },
+        {
+          "title": "Captura y SCM alternativos",
+          "content": "Sin dato verificado esta semana.",
+          "why": "Caribe: pendiente."
+        }
+      ]
+    }
+  ],
+  "news": [
+    {
+      "category": "📦 Materias primas, combustibles & fletes",
+      "title": "El indice Baltic de graneles secos acumula segunda caida semanal consecutiva",
+      "source": "Baird Maritime",
+      "date": "2026-12-18",
+      "url": "https://www.bairdmaritime.com/shipping/dry-cargo/bulkers/baltic-dry-bulk-index-continues-losing-streak-for-second-straight-week",
+      "domicemImpact": false
+    },
+    {
+      "category": "📦 Materias primas, combustibles & fletes",
+      "title": "Petroleo: Brent baja de US$90 y WTI cerca de US$81 entre ataques hutíes y perspectiva de exceso de oferta en 2027",
+      "source": "Eastern Herald",
+      "date": "2026-12-21",
+      "url": "https://easternherald.com/market/oil-prices-today-brent-below-90-houthi-surplus/",
+      "domicemImpact": false
+    },
+    {
+      "category": "📦 Materias primas, combustibles & fletes",
+      "title": "Diesel EE.UU. cae 27.1 centavos a US$5.015/gal; 2026 cierra como el ano mas caro registrado",
+      "source": "CCJ Digital (datos EIA)",
+      "date": "2026-12-15",
+      "url": "https://www.ccjdigital.com/business/outlook-and-benchmarking/article/16581618/us-diesel-prices-in-2026-record-highs-weekly-trends-yearend-drop",
+      "domicemImpact": false
+    },
+    {
+      "category": "⚖️ Regulacion & macro",
+      "title": "Dolar hoy en Republica Dominicana: cotizacion de cierre del 21 de diciembre",
+      "source": "Infobae",
+      "date": "2026-12-21",
+      "url": "https://www.infobae.com/noticias/2026/12/21/dolar-hoy-en-republica-dominicana-cotizacion-de-cierre-del-21-de-diciembre/",
+      "domicemImpact": true
+    },
+    {
+      "category": "⚖️ Regulacion & macro",
+      "title": "Precio del dolar: tasas de compra y venta del Banco Central dominicano (referencia al 18-dic)",
+      "source": "Acento",
+      "date": "2026-12-20",
+      "url": "https://acento.com.do/economia/precio-del-dolar-hoy-tasas-de-compra-y-venta-durante-este-domingo-20-de-diciembre-9811003.html",
+      "domicemImpact": true
+    },
+    {
+      "category": "⚖️ Regulacion & macro",
+      "title": "TRM Colombia en 3,445.69 pesos, la mas baja en un mes",
+      "source": "Minuto30",
+      "date": "2026-12-21",
+      "url": "https://www.minuto30.com/dolar-hoy-colombia-trm-lunes-21-diciembre-2026/2465618/",
+      "domicemImpact": false
+    },
+    {
+      "category": "⚖️ Regulacion & macro",
+      "title": "Lira turca: USD/TRY sube a 51.44, debilitamiento de 20.33% en 12 meses",
+      "source": "Trading Economics",
+      "date": "2026-12-21",
+      "url": "https://tradingeconomics.com/turkey/currency",
+      "domicemImpact": false
+    }
+  ],
+  "marketMoves": []
+}
