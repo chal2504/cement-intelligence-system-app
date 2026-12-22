@@ -4,14 +4,14 @@
  "indicators": [
   {
    "label": "Brent",
-   "value": "US$88.39/bbl",
-   "delta": "▼ 0.2% dia",
-   "sentiment": "favorable"
+   "value": "US$93.56/bbl",
+   "delta": "▲ 3.3% dia",
+   "sentiment": "adverse"
   },
   {
    "label": "WTI",
-   "value": "~US$84/bbl",
-   "delta": "▲ ~3% dia",
+   "value": "US$84.36/bbl",
+   "delta": "▲ 3.3% dia",
    "sentiment": "adverse"
   },
   {
@@ -27,5 +27,9 @@
    "sentiment": "neutral"
   }
  ],
- "breaking": null
+ "breaking": {
+  "title": "Salto del crudo: Brent y WTI suben más de 3% en el día",
+  "detail": "Según Arbiterz (22 dic 2026), el Brent subió 3.26% a US$93.56 por barril y el WTI subió 3.29% a US$84.36. La fuente atribuye el alza a nuevos ataques a buques comerciales e infraestructura energética en Medio Oriente, que generan temor de interrupciones en los envíos de crudo.",
+  "url": "https://arbiterz.com/oil-prices-today-brent-climbs-to-93-56-wti-hits-84-36"
+ }
 }
