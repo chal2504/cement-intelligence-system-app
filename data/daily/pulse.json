@@ -4,25 +4,25 @@
  "indicators": [
   {
    "label": "Brent",
-   "value": "US$90.61/bbl (cierre 21 dic)",
-   "delta": "▲ 0.7% dia",
-   "sentiment": "adverse"
+   "value": "US$88.39/bbl",
+   "delta": "▼ 0.2% dia",
+   "sentiment": "favorable"
   },
   {
    "label": "WTI",
-   "value": "US$81.94/bbl (cierre 21 dic)",
-   "delta": "▲ 0.9% dia",
+   "value": "~US$84/bbl",
+   "delta": "▲ ~3% dia",
    "sentiment": "adverse"
   },
   {
    "label": "Flete BDI",
-   "value": "3,251 (21 dic)",
-   "delta": "▲ 2.5% dia",
+   "value": "3,277",
+   "delta": "▲ 0.8% dia",
    "sentiment": "adverse"
   },
   {
    "label": "USD/DOP",
-   "value": "61.43 (cierre 18 dic)",
+   "value": "60.94",
    "delta": "≈",
    "sentiment": "neutral"
   }
