@@ -4,20 +4,20 @@
  "indicators": [
   {
    "label": "Brent",
-   "value": "US$91.22/bbl",
-   "delta": "▼ 2.9% dia",
+   "value": "US$90.86/bbl",
+   "delta": "▼ 3.2% dia",
    "sentiment": "favorable"
   },
   {
    "label": "WTI",
-   "value": "US$81.86/bbl",
-   "delta": "▼ 2.9% dia",
+   "value": "US$82.04/bbl",
+   "delta": "▼ 2.7% dia",
    "sentiment": "favorable"
   },
   {
    "label": "Flete BDI",
-   "value": "3,259",
-   "delta": "▼ 0.6% dia",
+   "value": "3,277 (22 dic)",
+   "delta": "▼ 0.55% dia",
    "sentiment": "favorable"
   },
   {
@@ -27,5 +27,9 @@
    "sentiment": "neutral"
   }
  ],
- "breaking": null
+ "breaking": {
+  "title": "Brent cae más de 3% tras comentario de Trump sobre Irán",
+  "detail": "Invezz reporta que el Brent tocó un mínimo de sesión de US$90.40 el 23 dic. Esto ocurrió después de que Trump dijera que no tiene planes inmediatos de atacar Irán. Al mismo tiempo hay nuevas denuncias iraníes de incidentes con petroleros en el Estrecho de Ormuz. A las 12:56 hora del Reino Unido, el Brent de febrero cotizaba a US$91.35, un 2.72% menos que el cierre del martes (US$93.90). La caída llegó a -3.24% a media tarde según oilprice.net.",
+  "url": "https://invezz.com/au/news/2026/12/23/oil-price-today-trumps-iran-remarks-pushes-brent-towards-dollar90"
+ }
 }
