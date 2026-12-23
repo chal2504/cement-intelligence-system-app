@@ -1,24 +1,24 @@
 {
- "updated": "2026-12-22",
- "updatedLabel": "22 dic 2026",
+ "updated": "2026-12-23",
+ "updatedLabel": "23 dic 2026",
  "indicators": [
   {
    "label": "Brent",
-   "value": "US$93.56/bbl",
-   "delta": "▲ 3.3% dia",
-   "sentiment": "adverse"
+   "value": "US$88.27/bbl",
+   "delta": "▼ 3.4% dia",
+   "sentiment": "favorable"
   },
   {
    "label": "WTI",
-   "value": "US$84.36/bbl",
-   "delta": "▲ 3.3% dia",
-   "sentiment": "adverse"
+   "value": "US$83.12/bbl",
+   "delta": "▼ 1.4% dia",
+   "sentiment": "favorable"
   },
   {
    "label": "Flete BDI",
-   "value": "3,277",
-   "delta": "▲ 0.8% dia",
-   "sentiment": "adverse"
+   "value": "3,259",
+   "delta": "▼ 0.55% dia",
+   "sentiment": "favorable"
   },
   {
    "label": "USD/DOP",
@@ -28,8 +28,8 @@
   }
  ],
  "breaking": {
-  "title": "Salto del crudo: Brent y WTI suben más de 3% en el día",
-  "detail": "Según Arbiterz (22 dic 2026), el Brent subió 3.26% a US$93.56 por barril y el WTI subió 3.29% a US$84.36. La fuente atribuye el alza a nuevos ataques a buques comerciales e infraestructura energética en Medio Oriente, que generan temor de interrupciones en los envíos de crudo.",
-  "url": "https://arbiterz.com/oil-prices-today-brent-climbs-to-93-56-wti-hits-84-36"
+  "title": "Brent cae más de 3% en la jornada del 23 dic",
+  "detail": "Según coindataflow.com (actualizado 2026-12-23 14:55 UTC), el Brent cotiza a US$88.27, un 3.36% menos en el día. El cierre previo fue US$91.34 y el rango del día va de 88.11 a 91.48. Es un precio intradía y puede cambiar al cierre.",
+  "url": "https://coindataflow.com/en/commodity/brent-crude-oil"
  }
 }
