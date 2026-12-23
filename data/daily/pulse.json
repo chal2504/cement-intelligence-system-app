@@ -4,20 +4,20 @@
  "indicators": [
   {
    "label": "Brent",
-   "value": "US$88.27/bbl",
-   "delta": "▼ 3.4% dia",
+   "value": "US$91.22/bbl",
+   "delta": "▼ 2.9% dia",
    "sentiment": "favorable"
   },
   {
    "label": "WTI",
-   "value": "US$83.12/bbl",
-   "delta": "▼ 1.4% dia",
+   "value": "US$81.86/bbl",
+   "delta": "▼ 2.9% dia",
    "sentiment": "favorable"
   },
   {
    "label": "Flete BDI",
    "value": "3,259",
-   "delta": "▼ 0.55% dia",
+   "delta": "▼ 0.6% dia",
    "sentiment": "favorable"
   },
   {
@@ -27,9 +27,5 @@
    "sentiment": "neutral"
   }
  ],
- "breaking": {
-  "title": "Brent cae más de 3% en la jornada del 23 dic",
-  "detail": "Según coindataflow.com (actualizado 2026-12-23 14:55 UTC), el Brent cotiza a US$88.27, un 3.36% menos en el día. El cierre previo fue US$91.34 y el rango del día va de 88.11 a 91.48. Es un precio intradía y puede cambiar al cierre.",
-  "url": "https://coindataflow.com/en/commodity/brent-crude-oil"
- }
+ "breaking": null
 }
