@@ -1,0 +1,941 @@
+{
+  "meta": {
+    "edition": 24,
+    "week": "28 dic-3 ene 2027",
+    "dates": "28 dic-3 ene 2027",
+    "timestamp": "2026-12-28"
+  },
+  "hero": {
+    "eyebrow": "Informe de inteligencia - No es noticias, es interpretacion",
+    "title": "Brent cerca de US$91 cierra el año al alza, pero diesel y fletes de buques menores ceden",
+    "lede": "El Brent ronda US$90.77/bbl el 28-dic y va camino de su mayor alza anual desde 2021, con el riesgo de Ormuz como motor. En cambio, el diesel minorista de EE.UU. bajó a US$4.786/gal (EIA, 21-dic) y Supramax y Handysize cayeron en la ultima semana reportada. Platts reporta contratos de cemento turco para 2027 en low-$60s/t FOB, US$5-8 sobre 2026 en el segmento de EE.UU. Esta semana no se verifico noticia especifica de Argos PR, Domicem ni de otras empresas de PR o RD, y los datos sin fuente aparecen como n/d.",
+    "stamp": "Datos al 28-dic-2026 (el dato mas reciente de cada indicador lleva su fecha). Las cifras marcadas EST son estimaciones trianguladas, no precios cotizados. Metodologia y fuentes al pie; donde no hubo fuente verificada esta semana se indica n/d."
+  },
+  "executiveSummary": [
+    {
+      "title": "Brent ~US$90.77/bbl, rumbo a su mayor alza anual desde 2021",
+      "category": "cost",
+      "categoryLabel": "Costo",
+      "description": "Zeebiz reporta que el crudo se mantiene estable el 28-dic con el foco en Ormuz y las conversaciones EE.UU.-Iran. Mantiene presion sobre combustibles y fletes."
+    },
+    {
+      "title": "Diesel minorista EE.UU. cae a US$4.786/gal (EIA, 21-dic)",
+      "category": "cost",
+      "categoryLabel": "Costo",
+      "description": "Segun Latin Times, bajo 22.9 centavos en una semana. Alivia el costo logistico terrestre; el dato EIA del 28-dic aun no estaba publicado."
+    },
+    {
+      "title": "Dry bulk: BDI 3,259 pts el 23-dic; Panamax y Supramax a la baja",
+      "category": "cost",
+      "categoryLabel": "Costo",
+      "description": "Baird Maritime reporta que el Panamax cayo a 2,251 pts y el Supramax a 1,815 pts, en su septima sesion consecutiva de bajas. Es favorable para el flete de clinker y cemento a granel."
+    },
+    {
+      "title": "Cemento turco para 2027: contratos en low-$60s/t FOB",
+      "category": "cost",
+      "categoryLabel": "Costo",
+      "description": "Platts (S&P, 4-dic-2026) reporta contratos de cemento turco en low-$60s FOB, US$5-8 sobre 2026, y Platts CEMDEX Turkey en US$58/t. Presiona el costo de importacion hacia 2027."
+    },
+    {
+      "title": "Jamaica abrio la puerta a importadores: licencias a cinco empresas",
+      "category": "competition",
+      "categoryLabel": "Competencia",
+      "description": "CemNet reporta licencias para importar 390,000t combinadas (Rockhard, Tank-Weld, Island Concrete, Gore, The Buying House), tras fallas de suministro de Caribbean Cement. Es el precedente caribeño mas claro de escasez que abre importacion."
+    },
+    {
+      "title": "Caribbean Cement retoma exportaciones regionales (Bahamas; Cayman por iniciar)",
+      "category": "competition",
+      "categoryLabel": "Competencia",
+      "description": "Con utilidades de J$7.15 mil millones en nueve meses (+48%), el productor jamaiquino reanudo envios a Bahamas en septiembre. Compite en mercados caribeños de interes."
+    },
+    {
+      "title": "CBAM en fase definitiva: certificados de importaciones 2026 salen a la venta en feb-2027",
+      "category": "regulation",
+      "categoryLabel": "Regulacion",
+      "description": "CemNet recoge ese calendario. Es una de las razones por las que los exportadores del Mediterraneo podrian reorientar volumen; esa lectura es estimacion propia."
+    },
+    {
+      "title": "EE.UU. importa mucho cemento turco y paga CIF Houston US$95.75/t",
+      "category": "opportunity",
+      "categoryLabel": "Oportunidad",
+      "description": "Platts reporta a Turquia como primer exportador a EE.UU. con casi 6.1 millones de t en enero-septiembre y cemento CIF Houston en US$95.75/t. Es referencia de precio para evaluar la exportacion de Domicem (analisis propio, requiere validar calidad y logistica)."
+    }
+  ],
+  "risks": {
+    "critical": [
+      {
+        "title": "Choque energetico por Ormuz",
+        "description": "Brent cerca de US$91 y con ataques a buques reportados cerca de Ormuz (Eastern Herald, 28-dic). Un repunte encareceria combustible y flete (lectura propia)."
+      },
+      {
+        "title": "Alza de precios de importacion de cemento 2027",
+        "description": "Platts reporta contratos turcos en low-$60s/t FOB, US$5-8 sobre 2026. Presiona costos de quien importa o compite con importado."
+      }
+    ],
+    "emerging": [
+      {
+        "title": "CBAM podria reorientar volumen turco y egipcio",
+        "description": "El calendario de certificados (feb-2027) fue reportado por CemNet; el efecto sobre el Caribe es estimacion propia."
+      },
+      {
+        "title": "Mas importadores en mercados con escasez",
+        "description": "Jamaica otorgo licencias a cinco importadores en 2026; el patron podria repetirse en otros mercados con fallas de suministro (estimacion propia)."
+      }
+    ],
+    "opportunities": [
+      {
+        "title": "Fletes de buques menores a la baja",
+        "description": "Handysize -4.61% y Supramax -5.56% en la semana reportada por Benzinga; Panamax a su minimo desde el 25-nov (Baird, 23-dic). Ventana favorable para fijar fletes."
+      },
+      {
+        "title": "Referencia de precio en EE.UU. para exportar",
+        "description": "Cemento CIF Houston US$95.75/t (Platts, 4-dic-2026). Domicem puede comparar su costo puesto en Golfo contra esa referencia (analisis propio)."
+      }
+    ]
+  },
+  "priceBoard": [
+    {
+      "group": "Clinker & cemento",
+      "indicator": "Clinker FOB Turquia",
+      "value": "US$44-48/t (feb-2026)",
+      "numeric": 46.0,
+      "est": false,
+      "week": {
+        "dir": "nd",
+        "sentiment": "neutral",
+        "label": "n/d"
+      },
+      "month": {
+        "dir": "nd",
+        "sentiment": "neutral",
+        "label": "n/d"
+      },
+      "year": {
+        "dir": "nd",
+        "sentiment": "neutral",
+        "label": "n/d"
+      },
+      "reference": "Argus Cement & Clinker supplement 26-1 (feb-2026), el dato mas reciente verificado; S&P 4-dic-2026 indica que los benchmarks turcos CLX/CEMDEX se mantuvieron en rango hasta noviembre"
+    },
+    {
+      "group": "Clinker & cemento",
+      "indicator": "Cemento granel FOB Turquia",
+      "value": "US$58/t",
+      "numeric": 58.0,
+      "est": false,
+      "week": {
+        "dir": "nd",
+        "sentiment": "neutral",
+        "label": "n/d"
+      },
+      "month": {
+        "dir": "nd",
+        "sentiment": "neutral",
+        "label": "n/d"
+      },
+      "year": {
+        "dir": "nd",
+        "sentiment": "nd",
+        "label": "n/d"
+      },
+      "reference": "Platts CEMDEX Turkey via S&P Global, 4-dic-2026 (subio US$2.5/t en el periodo que cubre el articulo, no especificado); contratos 2027 en low-$60s/t FOB"
+    },
+    {
+      "group": "Clinker & cemento",
+      "indicator": "Clinker CIF Caribe (EST)",
+      "value": "n/d",
+      "numeric": null,
+      "est": true,
+      "week": {
+        "dir": "nd",
+        "sentiment": "neutral",
+        "label": "n/d"
+      },
+      "month": {
+        "dir": "nd",
+        "sentiment": "neutral",
+        "label": "n/d"
+      },
+      "year": {
+        "dir": "nd",
+        "sentiment": "neutral",
+        "label": "n/d"
+      },
+      "reference": "No hay cotizacion verificada del flete Turquia-Caribe esta semana; no se triangula"
+    },
+    {
+      "group": "Combustibles",
+      "indicator": "Petcoke FOB USGC (EST)",
+      "value": "n/d",
+      "numeric": null,
+      "est": true,
+      "week": {
+        "dir": "nd",
+        "sentiment": "neutral",
+        "label": "n/d"
+      },
+      "month": {
+        "dir": "nd",
+        "sentiment": "neutral",
+        "label": "n/d"
+      },
+      "year": {
+        "dir": "nd",
+        "sentiment": "neutral",
+        "label": "n/d"
+      },
+      "reference": "Sin dato verificado esta semana. S&P (4-dic-2026) indica que el petcoke empuja al alza los costos del cemento, sin cifra utilizable"
+    },
+    {
+      "group": "Combustibles",
+      "indicator": "Carbon API2",
+      "value": "n/d",
+      "numeric": null,
+      "est": false,
+      "week": {
+        "dir": "nd",
+        "sentiment": "neutral",
+        "label": "n/d"
+      },
+      "month": {
+        "dir": "nd",
+        "sentiment": "neutral",
+        "label": "n/d"
+      },
+      "year": {
+        "dir": "nd",
+        "sentiment": "neutral",
+        "label": "n/d"
+      },
+      "reference": "Sin dato verificado esta semana"
+    },
+    {
+      "group": "Combustibles",
+      "indicator": "Gas Henry Hub",
+      "value": "US$3.29/MMBtu (27-nov)",
+      "numeric": 3.29,
+      "est": false,
+      "week": {
+        "dir": "nd",
+        "sentiment": "neutral",
+        "label": "n/d"
+      },
+      "month": {
+        "dir": "nd",
+        "sentiment": "neutral",
+        "label": "n/d"
+      },
+      "year": {
+        "dir": "nd",
+        "sentiment": "neutral",
+        "label": "n/d"
+      },
+      "reference": "EIA semana 27-nov-2026 (via Apify EIA scraper); es el dato mas reciente que se verifico"
+    },
+    {
+      "group": "Combustibles",
+      "indicator": "Diesel EE.UU. (retail, EIA)",
+      "value": "US$4.786/gal (21-dic)",
+      "numeric": 4.786,
+      "est": false,
+      "week": {
+        "dir": "down",
+        "sentiment": "favorable",
+        "label": "▼ 22.9¢"
+      },
+      "month": {
+        "dir": "down",
+        "sentiment": "favorable",
+        "label": "▼ 50¢ vs 7-dic"
+      },
+      "year": {
+        "dir": "nd",
+        "sentiment": "neutral",
+        "label": "n/d"
+      },
+      "reference": "EIA via Latin Times 27-dic-2026 (4.786, baja de 22.9 centavos en la semana); comparativo mensual vs US$5.286 del 7-dic (EIA via Apify), calculo propio"
+    },
+    {
+      "group": "SCM (materiales cementantes suplementarios)",
+      "indicator": "Fly ash (EST)",
+      "value": "n/d",
+      "numeric": null,
+      "est": true,
+      "week": {
+        "dir": "nd",
+        "sentiment": "neutral",
+        "label": "n/d"
+      },
+      "month": {
+        "dir": "nd",
+        "sentiment": "neutral",
+        "label": "n/d"
+      },
+      "year": {
+        "dir": "nd",
+        "sentiment": "neutral",
+        "label": "n/d"
+      },
+      "reference": "Sin fuente verificada esta semana"
+    },
+    {
+      "group": "SCM (materiales cementantes suplementarios)",
+      "indicator": "Escoria GGBFS (EST)",
+      "value": "n/d",
+      "numeric": null,
+      "est": true,
+      "week": {
+        "dir": "nd",
+        "sentiment": "neutral",
+        "label": "n/d"
+      },
+      "month": {
+        "dir": "nd",
+        "sentiment": "neutral",
+        "label": "n/d"
+      },
+      "year": {
+        "dir": "nd",
+        "sentiment": "neutral",
+        "label": "n/d"
+      },
+      "reference": "Sin fuente verificada esta semana"
+    },
+    {
+      "group": "Fletes maritimos",
+      "indicator": "BDI (Baltic Dry Index)",
+      "value": "3,259 pts (23-dic)",
+      "numeric": 3259.0,
+      "est": false,
+      "week": {
+        "dir": "up",
+        "sentiment": "adverse",
+        "label": "▲ 2.40%"
+      },
+      "month": {
+        "dir": "down",
+        "sentiment": "favorable",
+        "label": "▼ ~2.3% vs 8-dic"
+      },
+      "year": {
+        "dir": "nd",
+        "sentiment": "neutral",
+        "label": "n/d"
+      },
+      "reference": "Baird Maritime 23-dic-2026 (nivel); Benzinga (variacion semanal del BDI); Kalkine 8-dic (3,336, base del comparativo, calculo propio)"
+    },
+    {
+      "group": "Fletes maritimos",
+      "indicator": "Handysize (BHSI)",
+      "value": "n/d (nivel no verificado)",
+      "numeric": null,
+      "est": false,
+      "week": {
+        "dir": "down",
+        "sentiment": "favorable",
+        "label": "▼ 4.61%"
+      },
+      "month": {
+        "dir": "nd",
+        "sentiment": "neutral",
+        "label": "n/d"
+      },
+      "year": {
+        "dir": "nd",
+        "sentiment": "neutral",
+        "label": "n/d"
+      },
+      "reference": "Benzinga/Capital Link, resumen semanal publicado a fines de dic-2026; no se encontro el nivel en US$/dia"
+    },
+    {
+      "group": "Fletes maritimos",
+      "indicator": "Supramax (BSI)",
+      "value": "1,815 pts (23-dic)",
+      "numeric": 1815.0,
+      "est": false,
+      "week": {
+        "dir": "down",
+        "sentiment": "favorable",
+        "label": "▼ 5.56%"
+      },
+      "month": {
+        "dir": "down",
+        "sentiment": "favorable",
+        "label": "▼ ~4.3% vs 8-dic"
+      },
+      "year": {
+        "dir": "nd",
+        "sentiment": "neutral",
+        "label": "n/d"
+      },
+      "reference": "Baird Maritime 23-dic-2026 (1,815 pts); Benzinga (variacion semanal); Kalkine 8-dic (1,897, base del comparativo, calculo propio); US$/dia n/d"
+    },
+    {
+      "group": "Fletes maritimos",
+      "indicator": "Panamax (BPI)",
+      "value": "US$20,263/dia (23-dic); 2,251 pts",
+      "numeric": 20263.0,
+      "est": false,
+      "week": {
+        "dir": "down",
+        "sentiment": "favorable",
+        "label": "▼ 1.88%"
+      },
+      "month": {
+        "dir": "down",
+        "sentiment": "favorable",
+        "label": "▼ ~11.6% vs 8-dic"
+      },
+      "year": {
+        "dir": "nd",
+        "sentiment": "neutral",
+        "label": "n/d"
+      },
+      "reference": "Baird Maritime 23-dic-2026 (ganancia diaria y puntos); Benzinga (variacion semanal); Kalkine 8-dic (2,545, base del comparativo, calculo propio)"
+    },
+    {
+      "group": "Macro & divisas",
+      "indicator": "Brent",
+      "value": "US$90.77/bbl",
+      "numeric": 90.77,
+      "est": false,
+      "week": {
+        "dir": "flat",
+        "sentiment": "neutral",
+        "label": "≈ vs cierre 24-dic (90.80)"
+      },
+      "month": {
+        "dir": "down",
+        "sentiment": "favorable",
+        "label": "▼ 2.5%"
+      },
+      "year": {
+        "dir": "up",
+        "sentiment": "adverse",
+        "label": "▲ 48.9% YTD"
+      },
+      "reference": "Trading Economics via Ukrmedia 28-dic-2026; cierre 24-dic via World Oil Monitor; variaciones mensual y YTD de crudeoilprices.today 28-dic"
+    },
+    {
+      "group": "Macro & divisas",
+      "indicator": "WTI",
+      "value": "US$81.14/bbl",
+      "numeric": 81.14,
+      "est": false,
+      "week": {
+        "dir": "flat",
+        "sentiment": "neutral",
+        "label": "≈ vs cierre 24-dic (80.93)"
+      },
+      "month": {
+        "dir": "down",
+        "sentiment": "favorable",
+        "label": "▼ 2.8%"
+      },
+      "year": {
+        "dir": "up",
+        "sentiment": "adverse",
+        "label": "▲ 41.1% YTD"
+      },
+      "reference": "Trading Economics via Ukrmedia 28-dic-2026; cierre 24-dic via World Oil Monitor; variaciones mensual y YTD de crudeoilprices.today 28-dic"
+    },
+    {
+      "group": "Macro & divisas",
+      "indicator": "USD/TRY",
+      "value": "n/d",
+      "numeric": null,
+      "est": false,
+      "week": {
+        "dir": "nd",
+        "sentiment": "neutral",
+        "label": "n/d"
+      },
+      "month": {
+        "dir": "nd",
+        "sentiment": "neutral",
+        "label": "n/d"
+      },
+      "year": {
+        "dir": "nd",
+        "sentiment": "neutral",
+        "label": "n/d"
+      },
+      "reference": "Sin dato verificado esta semana"
+    },
+    {
+      "group": "Macro & divisas",
+      "indicator": "USD/COP",
+      "value": "n/d",
+      "numeric": null,
+      "est": false,
+      "week": {
+        "dir": "nd",
+        "sentiment": "neutral",
+        "label": "n/d"
+      },
+      "month": {
+        "dir": "nd",
+        "sentiment": "neutral",
+        "label": "n/d"
+      },
+      "year": {
+        "dir": "nd",
+        "sentiment": "neutral",
+        "label": "n/d"
+      },
+      "reference": "Sin dato verificado esta semana"
+    },
+    {
+      "group": "Macro & divisas",
+      "indicator": "USD/DOP",
+      "value": "RD$60.87",
+      "numeric": 60.87,
+      "est": false,
+      "week": {
+        "dir": "nd",
+        "sentiment": "neutral",
+        "label": "n/d"
+      },
+      "month": {
+        "dir": "up",
+        "sentiment": "adverse",
+        "label": "▲ 0.53%"
+      },
+      "year": {
+        "dir": "nd",
+        "sentiment": "neutral",
+        "label": "n/d"
+      },
+      "reference": "Xe, tasa media 28-dic-2026 13:45 UTC; variacion de 30 dias segun Wise; BCRD referencia oficial 24-dic: compra 60.7780 / venta 61.1326 (El Comercio)"
+    }
+  ],
+  "landedCostChart": {
+    "origins": [
+      {
+        "origin": "Colombia (n/d)",
+        "fob": null,
+        "freight": null,
+        "total": null
+      },
+      {
+        "origin": "Egipto (n/d)",
+        "fob": null,
+        "freight": null,
+        "total": null
+      },
+      {
+        "origin": "Argelia (n/d)",
+        "fob": null,
+        "freight": null,
+        "total": null
+      },
+      {
+        "origin": "Turquia (EST: CEMDEX FOB 58 + flete Med-Houston 35.5; NO es destino Caribe)",
+        "fob": 58,
+        "freight": 35.5,
+        "total": 93.5
+      },
+      {
+        "origin": "Vietnam (n/d: Platts solo reporta low-$40s FOB para EE.UU.)",
+        "fob": null,
+        "freight": null,
+        "total": null
+      }
+    ]
+  },
+  "boardBox": {
+    "argosPR": "Esta semana no se verifico noticia especifica de Argos PR ni de PR. Lo que si hay: diesel EE.UU. a la baja (US$4.786/gal, EIA 21-dic), fletes de buques menores a la baja y contratos turcos 2027 mas caros (Platts). Conviene revisar la cobertura de flete antes de que los contratos 2027 suban el costo del importado.",
+    "domicem": "Sin noticia verificada de Domicem o RD esta semana. La referencia para exportar a EE.UU. es cemento CIF Houston US$95.75/t y flete Med-Houston US$35.5/t (Platts, 4-dic-2026); el costo puesto desde RD hay que calcularlo con datos propios (analisis propio). USD/DOP en RD$60.87 (Xe, 28-dic).",
+    "questions": [
+      "¿Conviene fijar flete ahora mientras Supramax y Handysize caen, dado que el Brent sigue expuesto al riesgo de Ormuz?",
+      "¿Como competiria Domicem contra el cemento turco en el Golfo de EE.UU., con CIF Houston en US$95.75/t como referencia?",
+      "¿Debemos preparar una respuesta si aparecen importadores en nuestros mercados, como ocurrio en Jamaica con cinco licencias en 2026?"
+    ]
+  },
+  "sections": [
+    {
+      "id": "s2",
+      "num": 2,
+      "title": "Materias primas",
+      "subtitle": "Clinker y cemento: precios de referencia",
+      "subsections": [
+        {
+          "title": "Clinker",
+          "content": "El ultimo dato verificado del clinker FOB Turquia es US$44-48/t (Argus, feb-2026). S&P reporta que Vietnam subio su clinker de exportacion cerca de 22.4% entre mayo y noviembre.",
+          "why": "Caribe: no hay cotizacion fresca; el dato de Argus es antiguo."
+        },
+        {
+          "title": "Cemento granel",
+          "content": "Platts CEMDEX Turkey subio US$2.5/t hasta US$58/t (S&P, 4-dic-2026). Los contratos turcos para 2027 se reportan en low-$60s FOB.",
+          "why": "Caribe: un cemento turco mas caro sube el techo de precio de los importadores competidores."
+        },
+        {
+          "title": "Otros insumos",
+          "content": "No se verificaron esta semana precios de caliza ni yeso.",
+          "why": "Caribe: dato n/d; no se estima."
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "num": 3,
+      "title": "Combustibles",
+      "subtitle": "Energia para hornos y logistica",
+      "subsections": [
+        {
+          "title": "Petcoke y carbon",
+          "content": "No se verifico cotizacion de petcoke FOB USGC ni de carbon API2 esta semana. S&P cita al petcoke entre los factores que elevan los costos del cemento.",
+          "why": "Caribe: sin dato duro, el riesgo se sigue por el Brent."
+        },
+        {
+          "title": "Diesel y gas",
+          "content": "El diesel EIA bajo a US$4.786/gal el 21-dic. El ultimo Henry Hub verificado es US$3.29/MMBtu (27-nov).",
+          "why": "Caribe: alivia el transporte terrestre de cemento y agregados."
+        },
+        {
+          "title": "Petroleo",
+          "content": "Brent en US$90.77/bbl y WTI en US$81.14/bbl el 28-dic. Zeebiz reporta que el Brent va rumbo a su mayor alza anual desde 2021.",
+          "why": "Caribe: fuel oil y flete siguen ligados a la geopolitica de Ormuz."
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "num": 4,
+      "title": "Fletes maritimos",
+      "subtitle": "Dry bulk cierra diciembre con tono mixto",
+      "subsections": [
+        {
+          "title": "BDI",
+          "content": "El BDI quedo en 3,259 pts el 23-dic, tras tocar su maximo desde el 9-dic (Baird Maritime).",
+          "why": "Caribe: tendencia lateral en el indice general."
+        },
+        {
+          "title": "Panamax y Supramax",
+          "content": "Panamax en 2,251 pts (US$20,263/dia) y Supramax en 1,815 pts el 23-dic; este ultimo acumulo siete sesiones de baja.",
+          "why": "Caribe: los buques menores son los relevantes para clinker y cemento; la baja favorece."
+        },
+        {
+          "title": "Ruta Mediterraneo-Houston",
+          "content": "Platts reporta flete Mediterraneo-Houston en US$35.5/t, US$3.2/t (10%) mas alto, segun el articulo del 4-dic.",
+          "why": "Caribe: referencia para triangular importacion turca; no es flete directo al Caribe."
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "num": 5,
+      "title": "Importaciones",
+      "subtitle": "Flujos hacia EE.UU. y el Caribe",
+      "subsections": [
+        {
+          "title": "EE.UU.",
+          "content": "Segun Platts, Turquia fue el primer exportador a EE.UU. con casi 6.1 millones de t en enero-septiembre, y Vietnam el segundo con 5.1 millones de t.",
+          "why": "Caribe: EE.UU. absorbe oferta que tambien podria dirigirse al Caribe."
+        },
+        {
+          "title": "Jamaica",
+          "content": "Jamaica aprobo licencias para importar 390,000t combinadas a cinco empresas (CemNet, 22-jun-2026).",
+          "why": "Caribe: demuestra que un mercado con productor unico puede abrirse rapido a importados."
+        },
+        {
+          "title": "PR y RD",
+          "content": "No hay dato verificado de importaciones de PR o RD esta semana.",
+          "why": "Caribe: n/d."
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "num": 6,
+      "title": "SCM",
+      "subtitle": "Cenizas, escoria y alternativas",
+      "subsections": [
+        {
+          "title": "Fly ash",
+          "content": "No se verifico un precio de fly ash esta semana.",
+          "why": "Caribe: n/d."
+        },
+        {
+          "title": "Escoria GGBFS",
+          "content": "No se verifico un precio de GGBFS esta semana.",
+          "why": "Caribe: n/d."
+        },
+        {
+          "title": "Lectura",
+          "content": "Sin datos de SCM no se hace comparacion de costo contra clinker (analisis propio).",
+          "why": "Caribe: pendiente para la proxima edicion."
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "num": 7,
+      "title": "Competencia",
+      "subtitle": "Productores e importadores",
+      "subsections": [
+        {
+          "title": "Caribbean Cement",
+          "content": "Gano J$7.15 mil millones en nueve meses de 2026 (+48%), segun Jamaica Homes (16-dic). Reanudo envios a Bahamas en septiembre y espera enviar a Cayman.",
+          "why": "Caribe: un exportador regional con capacidad creciente."
+        },
+        {
+          "title": "Importadores jamaiquinos",
+          "content": "Jamaica Homes (19-nov) lista aprobaciones de importacion para seis empresas, incluidas Jamaica Logistics International, Rock Hard, Tank-Weld, Island Concrete, Gore y The Buying House.",
+          "why": "Caribe: nuevos actores importadores con licencia."
+        },
+        {
+          "title": "Consolidacion global",
+          "content": "CemNet reporta que la autoridad de competencia de Brasil aprobo en diciembre la adquisicion por Huaxin del negocio CSN Cimentos.",
+          "why": "Caribe: sin impacto directo verificado."
+        }
+      ]
+    },
+    {
+      "id": "s8",
+      "num": 8,
+      "title": "Caribe",
+      "subtitle": "Mercados e intercambio regional",
+      "subsections": [
+        {
+          "title": "Jamaica",
+          "content": "CemNet reporta que Caribbean Cement sufrio disrupciones de produccion por lluvias, falta de materias primas y trabajos de ampliacion de horno. La demanda subio por la reconstruccion tras el huracan Melissa.",
+          "why": "Caribe: escasez que abre importacion es el patron a vigilar."
+        },
+        {
+          "title": "Bahamas y Cayman",
+          "content": "Segun Jamaica Homes, Caribbean Cement reanudo envios a Bahamas en septiembre y espera iniciar a Cayman.",
+          "why": "Caribe: compite por clientes en esos mercados."
+        },
+        {
+          "title": "Barbados",
+          "content": "Precedente historico: el CCJ fallo a favor de COTED en su disputa con Rock Hard sobre el arancel de importacion de cemento en Barbados.",
+          "why": "Caribe: los aranceles CET se usan para proteger productores locales."
+        }
+      ]
+    },
+    {
+      "id": "s9",
+      "num": 9,
+      "title": "Construccion",
+      "subtitle": "Demanda de obra",
+      "subsections": [
+        {
+          "title": "Jamaica",
+          "content": "La reconstruccion tras Melissa mantuvo alta la demanda de materiales segun Jamaica Homes (16-dic).",
+          "why": "Caribe: demanda sostenida que respalda importaciones."
+        },
+        {
+          "title": "Global",
+          "content": "El blog editorial de CemNet (17-dic) indica que el mundo uso menos cemento por quinto año consecutivo en 2026.",
+          "why": "Caribe: la demanda regional es mas relevante que la global."
+        },
+        {
+          "title": "PR, RD, Guyana y otros",
+          "content": "No se verifico noticia de construccion esta semana para PR, RD, Guyana, Barbados, Bahamas, Surinam, Trinidad ni Haiti.",
+          "why": "Caribe: n/d."
+        }
+      ]
+    },
+    {
+      "id": "s10",
+      "num": 10,
+      "title": "Regulacion",
+      "subtitle": "Comercio y carbono",
+      "subsections": [
+        {
+          "title": "CBAM",
+          "content": "CemNet reporta que el CBAM entro en fase definitiva en enero y los certificados para importaciones de 2026 saldran a la venta en febrero de 2027.",
+          "why": "Caribe: puede desviar cemento y clinker turco o egipcio hacia otros destinos (EST)."
+        },
+        {
+          "title": "EU ETS",
+          "content": "Segun CemNet, los ministros terminaron su reunion de diciembre sin acuerdo sobre la reforma del ETS.",
+          "why": "Caribe: incertidumbre que afecta a los exportadores del Mediterraneo."
+        },
+        {
+          "title": "EE.UU.",
+          "content": "No se verifico novedad de aranceles Seccion 232/301 ni antidumping sobre cemento o clinker esta semana.",
+          "why": "Caribe: n/d; mantener seguimiento."
+        }
+      ]
+    },
+    {
+      "id": "s11",
+      "num": 11,
+      "title": "Finanzas",
+      "subtitle": "Resultados y divisas",
+      "subsections": [
+        {
+          "title": "Caribbean Cement",
+          "content": "Reporto J$7.15 mil millones de utilidad en nueve meses, +48%, aunque una parada planificada de horno redujo la utilidad del tercer trimestre en 39% (Jamaica Homes).",
+          "why": "Caribe: un competidor con margenes altos tiene espacio para reaccionar en precio."
+        },
+        {
+          "title": "Divisas",
+          "content": "USD/DOP en RD$60.87 (Xe, 28-dic); referencia oficial BCRD del 24-dic: compra 60.7780 y venta 61.1326.",
+          "why": "Caribe: mas pesos por dolar encarece el insumo importado para RD."
+        },
+        {
+          "title": "USD/TRY y USD/COP",
+          "content": "No se verificaron esta semana.",
+          "why": "Caribe: n/d."
+        }
+      ]
+    },
+    {
+      "id": "s12",
+      "num": 12,
+      "title": "ESG",
+      "subtitle": "Carbono y descarbonizacion",
+      "subsections": [
+        {
+          "title": "Carbono",
+          "content": "Segun CemNet, con el calendario actual las asignaciones gratuitas de cemento en la UE se eliminan gradualmente hasta 2034.",
+          "why": "Caribe: eleva el costo de los exportadores que venden a la UE."
+        },
+        {
+          "title": "Captura de carbono",
+          "content": "CemNet indica que la captura aun necesita respaldo financiero.",
+          "why": "Caribe: sin impacto directo verificado."
+        },
+        {
+          "title": "Region",
+          "content": "No se verifico noticia ESG de PR, RD u otros mercados del Caribe.",
+          "why": "Caribe: n/d."
+        }
+      ]
+    },
+    {
+      "id": "s13",
+      "num": 13,
+      "title": "Tecnologia",
+      "subtitle": "Capacidad y operaciones",
+      "subsections": [
+        {
+          "title": "Ampliacion de horno",
+          "content": "CemNet vincula la falta de suministro en Jamaica con trabajos de ampliacion de horno en Caribbean Cement.",
+          "why": "Caribe: las paradas planificadas crean ventanas de importacion."
+        },
+        {
+          "title": "Capacidad molienda turca",
+          "content": "Medcem anuncio (S&P, 4-dic-2025) que sumara casi 1 millon de t de molienda hacia 2027.",
+          "why": "Caribe: dato de 2025, no de esta semana; indica mas oferta turca futura."
+        },
+        {
+          "title": "PR y RD",
+          "content": "No se verifico noticia tecnologica de Argos PR ni Domicem.",
+          "why": "Caribe: n/d."
+        }
+      ]
+    }
+  ],
+  "news": [
+    {
+      "category": "🏢 Empresas & competencia",
+      "title": "Caribbean Cement: utilidad de nueve meses sube 48% a J$7.15 mil millones; reanuda envios a Bahamas",
+      "source": "Jamaica Homes News",
+      "date": "2026-12-16",
+      "url": "https://news.jamaica-homes.com/2026/12/16/caribbean-cement-nine-month-profit-rebuilding-demand/",
+      "domicemImpact": false
+    },
+    {
+      "category": "🏢 Empresas & competencia",
+      "title": "Resumen 2026 de CemNet: Brasil aprueba la compra de CSN Cimentos (17 Mta) por Huaxin",
+      "source": "CemNet",
+      "date": "2026-12 (resumen anual, ~17-dic)",
+      "url": "https://www.cemnet.com/News/story/182646/2026-in-review-shifting-markets-trade-and-technology.html",
+      "domicemImpact": false
+    },
+    {
+      "category": "📦 Materias primas, combustibles & fletes",
+      "title": "Indice Baltic cae desde maximo de casi dos semanas; Panamax y Supramax a la baja",
+      "source": "Baird Maritime",
+      "date": "2026-12-23",
+      "url": "https://www.bairdmaritime.com/shipping/dry-cargo/bulkers/panamax-and-supramax-rate-drops-drag-baltic-index-down-from-nearly-two-week-high",
+      "domicemImpact": false
+    },
+    {
+      "category": "📦 Materias primas, combustibles & fletes",
+      "title": "Diesel en EE.UU. baja de US$5/gal: EIA registro US$4.786 el 21-dic",
+      "source": "Latin Times",
+      "date": "2026-12-27",
+      "url": "https://latintimes.com/us-diesel-prices-fall-below-five-dollars-603516",
+      "domicemImpact": false
+    },
+    {
+      "category": "🏝️ Caribe & construccion",
+      "title": "The Kiln at Rockfort: como se abrio la puerta de importacion en Jamaica en 2026",
+      "source": "Jamaica Homes News",
+      "date": "2026-11-19",
+      "url": "https://news.jamaica-homes.com/2026/11/19/the-kiln-at-rockfort/",
+      "domicemImpact": false
+    },
+    {
+      "category": "⚖️ Regulacion & macro",
+      "title": "CBAM definitivo y reforma del ETS sin acuerdo: resumen 2026",
+      "source": "CemNet",
+      "date": "2026-12 (resumen anual, ~17-dic)",
+      "url": "https://www.cemnet.com/News/story/182646/2026-in-review-shifting-markets-trade-and-technology.html",
+      "domicemImpact": false
+    },
+    {
+      "category": "⚖️ Regulacion & macro",
+      "title": "Petroleo hoy: Brent cerca de US$90.67 y WTI cerca de US$81.35 entre conversaciones EE.UU.-Iran y ataques en Ormuz",
+      "source": "Eastern Herald (cita a Reuters)",
+      "date": "2026-12-28",
+      "url": "https://easternherald.com/market/oil-prices-today-brent-90-us-iran-talks-hormuz-attacks/",
+      "domicemImpact": false
+    },
+    {
+      "category": "EE.UU. — Importacion/Exportacion",
+      "title": "Petcoke y fletes elevan precios de cemento y clinker; contratos 2027 turcos en low-$60s/t FOB",
+      "source": "S&P Global Commodity Insights (Platts)",
+      "date": "2026-12-04",
+      "url": "https://www.spglobal.com/energy/en/news-research/blog/metals/120426-petcoke-freight-costs-lift-cement-clinker-prices-drive-2027-demand",
+      "domicemImpact": true
+    }
+  ],
+  "marketMoves": [
+    {
+      "actor": "Gobierno de Jamaica / Rockhard Cement, Tank-Weld Metals, Island Concrete, Gore Developments, The Buying House",
+      "action": "import-license",
+      "market": "Jamaica",
+      "detail": "Jamaica aprobo licencias para que cinco empresas importen en conjunto 390,000t de cemento. El ministro Aubyn Hill dijo que la decision siguio consultas con la industria. La medida sigue a disrupciones de produccion en Caribbean Cement (lluvias, restricciones de materia prima y trabajos de ampliacion de horno). Fuente del 22-jun-2026.",
+      "impact": "Analisis propio: un mercado de productor unico se abrio a cinco importadores en semanas. Si RD o PR sufren fallas de suministro, un patron similar es plausible (EST).",
+      "url": "https://www.cemnet.com/News/story/181560/jamaica-approves-additional-cement-imports-to-ease-shortages.html"
+    },
+    {
+      "actor": "Jamaica Logistics International, Rock Hard Cement, Tank-Weld Metals, Island Concrete, Gore Developments, The Buying House",
+      "action": "import-license",
+      "market": "Jamaica",
+      "detail": "Jamaica Homes (19-nov-2026) informa que el 17 de junio el ministro Hill anuncio aprobaciones de importacion por seis meses: 100,000 t cada una para Jamaica Logistics International y Rock Hard, 60,000 t cada una para TankWeld e Island Concrete, 20,000 t para Gore y 150,000 t ampliadas para The Buying House. Un saco de 42.5 kg de un nuevo importador costaba J$1,552.50 frente a J$1,700 de lista para Carib Cement. Las cifras por empresa difieren de las de CemNet (390,000 t para cinco empresas).",
+      "impact": "Analisis propio: los importadores ya compiten en precio de saco con el productor local. Confirmar cifras oficiales antes de citarlas en directiva.",
+      "url": "https://news.jamaica-homes.com/2026/11/19/the-kiln-at-rockfort/"
+    },
+    {
+      "actor": "Caribbean Cement Company (Jamaica)",
+      "action": "market-opportunity",
+      "market": "Bahamas / Islas Caiman",
+      "detail": "Jamaica Homes (16-dic-2026) informa que Caribbean Cement reanudo envios a Bahamas en septiembre y espera empezar a enviar cemento a Islas Caiman.",
+      "impact": "Analisis propio: un productor regional con prioridad local pero con exportacion intermitente puede presionar precios en mercados pequenos. Para Domicem es un competidor potencial en islas, aunque no se verifico que compita directamente en RD o PR (EST).",
+      "url": "https://news.jamaica-homes.com/2026/12/16/caribbean-cement-nine-month-profit-rebuilding-demand/"
+    },
+    {
+      "actor": "Rock Hard Cement vs COTED/CARICOM (Barbados)",
+      "action": "tariff-dispute",
+      "market": "Barbados",
+      "detail": "Precedente historico (global cement, fecha exacta no verificada): el CCJ fallo a favor de COTED en su disputa con Rock Hard. Los productos de Rock Hard tenian un arancel de 5% como otros cementos hidraulicos. En mediados de 2019, COTED aprobo que Barbados aplicara 35%, frente a 15% al cemento gris, hasta mediados de 2021 para proteger a Arawak Cement.",
+      "impact": "Analisis propio: muestra que el CET puede usarse para frenar a un importador intra-CARICOM. No es un hecho de esta semana; se incluye como marco de riesgo.",
+      "url": "https://www.globalcement.com/news/11642-court-rules-in-favour-of-barbados-cement-import-tariff"
+    },
+    {
+      "actor": "Exportadores turcos y vietnamitas (Platts)",
+      "action": "market-opportunity",
+      "market": "EE.UU.",
+      "detail": "S&P/Platts (4-dic-2026): los proveedores turcos acordaron cemento en low-$60s/t FOB y los vietnamitas en low $40s/t FOB para ASTM Tipo I/II, US$5-8/t sobre los contratos de 2026. Segun el Departamento de Comercio de EE.UU., Turquia suministro casi 6.1 millones de t en enero-septiembre y Vietnam 5.1 millones de t.",
+      "impact": "Analisis propio: el mercado de EE.UU. paga CIF Houston US$95.75/t y es abastecido por grandes exportadores. Domicem tendria que competir contra esa oferta, y requiere validar calidad ASTM, flete y capacidad antes de salir a exportar (EST).",
+      "url": "https://www.spglobal.com/energy/en/news-research/blog/metals/120426-petcoke-freight-costs-lift-cement-clinker-prices-drive-2027-demand"
+    }
+  ]
+}
