@@ -4,8 +4,8 @@
  "indicators": [
   {
    "label": "Brent",
-   "value": "US$87.40/bbl",
-   "delta": "▲ 3.7% dia",
+   "value": "US$87.36/bbl",
+   "delta": "▲ 3.6% dia",
    "sentiment": "adverse"
   },
   {
@@ -16,20 +16,20 @@
   },
   {
    "label": "Flete BDI",
-   "value": "3,248 (24 dic)",
+   "value": "3,248 (cierre 24 dic)",
    "delta": "≈",
    "sentiment": "neutral"
   },
   {
    "label": "USD/DOP",
-   "value": "61.54",
+   "value": "61.23",
    "delta": "≈",
    "sentiment": "neutral"
   }
  ],
  "breaking": {
-  "title": "Salto del crudo: Brent sube cerca de 3.7% en el dia",
-  "detail": "Segun Trading Economics, el Brent subio a 87.40 USD/bbl el 31 dic 2026, un 3.66% mas que el dia anterior. La fuente atribuye el rebote a nuevas preocupaciones por interrupciones de suministro en Medio Oriente, que compensaron la presion de mayores inventarios en EE.UU. Otras fuentes consultadas muestran cifras distintas, asi que conviene verificar el dato.",
+  "title": "Brent rebota ~3.6% en el dia por temor a interrupciones de oferta en Medio Oriente",
+  "detail": "Segun Trading Economics, el Brent subio por encima de US$86 el barril el 31 de diciembre de 2026 y puso fin a tres sesiones de caidas. La fuente atribuye el alza a renovadas preocupaciones por interrupciones de oferta en Medio Oriente, que compensaron la presion de mayores inventarios en EE.UU. La pagina reporta el Brent en 87.40 USD/bbl, un 3.66% mas que el dia anterior.",
   "url": "https://tradingeconomics.com/commodity/brent-crude-oil"
  }
 }
