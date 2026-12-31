@@ -1,35 +1,35 @@
 {
- "updated": "2026-12-30",
- "updatedLabel": "30 dic 2026",
+ "updated": "2026-12-31",
+ "updatedLabel": "31 dic 2026",
  "indicators": [
   {
    "label": "Brent",
-   "value": "US$84.25/bbl",
-   "delta": "▼ 3.4% dia",
-   "sentiment": "favorable"
+   "value": "US$87.40/bbl",
+   "delta": "▲ 3.7% dia",
+   "sentiment": "adverse"
   },
   {
    "label": "WTI",
-   "value": "US$76.34/bbl",
-   "delta": "▼ 3.3% dia",
-   "sentiment": "favorable"
+   "value": "US$79.21/bbl",
+   "delta": "▲ 3.7% dia",
+   "sentiment": "adverse"
   },
   {
    "label": "Flete BDI",
-   "value": "3,248 (24 dic)",
+   "value": "3,248 (cierre 24 dic)",
    "delta": "≈",
    "sentiment": "neutral"
   },
   {
    "label": "USD/DOP",
-   "value": "61.17",
+   "value": "~61.2",
    "delta": "≈",
    "sentiment": "neutral"
   }
  ],
  "breaking": {
-  "title": "Crudo cae más de 3% en el día",
-  "detail": "La tabla de precios de Oilprice.com del 30 de diciembre, con 11 minutos de retraso, muestra el WTI en 76.34 (-3.28%) y el Brent en 84.25 (-3.36%). Otras fuentes reportan caídas menores más temprano en la sesión, tras el aumento de inventarios de crudo en EE. UU. que reportó el API.",
-  "url": "https://oilprice.com/oil-price-charts/"
+  "title": "Crudo rebota ~3.7% en el dia: Brent sobre US$87",
+  "detail": "Según Trading Economics, el Brent subió a 87.40 USD/bbl el 31 dic 2026 (+3.66% vs. el dia anterior), cortando tres sesiones de caidas por renovadas preocupaciones de suministro en Medio Oriente, que compensaron el aumento de inventarios en EE.UU. El titular de la fuente apunta a que Trump evalúa nuevos ataques contra Irán. Otras fuentes consultadas muestran cifras distintas para el dia, por lo que el dato puede variar.",
+  "url": "https://tradingeconomics.com/commodity/brent-crude-oil"
  }
 }
