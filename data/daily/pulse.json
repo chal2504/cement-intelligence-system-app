@@ -16,20 +16,20 @@
   },
   {
    "label": "Flete BDI",
-   "value": "3,248 (cierre 24 dic)",
+   "value": "3,248 (24 dic)",
    "delta": "≈",
    "sentiment": "neutral"
   },
   {
    "label": "USD/DOP",
-   "value": "~61.2",
+   "value": "61.54",
    "delta": "≈",
    "sentiment": "neutral"
   }
  ],
  "breaking": {
-  "title": "Crudo rebota ~3.7% en el dia: Brent sobre US$87",
-  "detail": "Según Trading Economics, el Brent subió a 87.40 USD/bbl el 31 dic 2026 (+3.66% vs. el dia anterior), cortando tres sesiones de caidas por renovadas preocupaciones de suministro en Medio Oriente, que compensaron el aumento de inventarios en EE.UU. El titular de la fuente apunta a que Trump evalúa nuevos ataques contra Irán. Otras fuentes consultadas muestran cifras distintas para el dia, por lo que el dato puede variar.",
+  "title": "Salto del crudo: Brent sube cerca de 3.7% en el dia",
+  "detail": "Segun Trading Economics, el Brent subio a 87.40 USD/bbl el 31 dic 2026, un 3.66% mas que el dia anterior. La fuente atribuye el rebote a nuevas preocupaciones por interrupciones de suministro en Medio Oriente, que compensaron la presion de mayores inventarios en EE.UU. Otras fuentes consultadas muestran cifras distintas, asi que conviene verificar el dato.",
   "url": "https://tradingeconomics.com/commodity/brent-crude-oil"
  }
 }
