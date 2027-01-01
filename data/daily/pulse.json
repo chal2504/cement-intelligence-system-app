@@ -4,19 +4,19 @@
  "indicators": [
   {
    "label": "Brent",
-   "value": "US$90.33/bbl",
+   "value": "US$90.33/bbl (cierre 31 dic; mercado cerrado 1 ene)",
    "delta": "▲ 7.1% dia",
    "sentiment": "adverse"
   },
   {
    "label": "WTI",
-   "value": "US$80.87/bbl",
+   "value": "US$80.87/bbl (cierre 31 dic; mercado cerrado 1 ene)",
    "delta": "▲ 5.9% dia",
    "sentiment": "adverse"
   },
   {
    "label": "Flete BDI",
-   "value": "3,248",
+   "value": "3,248 (ultimo dato 24 dic; sin nuevos valores hasta el 4 ene)",
    "delta": "≈",
    "sentiment": "neutral"
   },
@@ -28,8 +28,8 @@
   }
  ],
  "breaking": {
-  "title": "Salto del crudo: Brent +7.1% y WTI +5.9% por tensiones EE.UU.-Irán",
-  "detail": "Trading Economics reporta que el Brent cerró en US$90.33 (+US$6.01, +7.13%) y el WTI en US$80.87 (+US$4.51, +5.91%). Según la fuente, el repunte se dio tras reportes de que el presidente Trump evalúa una nueva ronda de ataques contra Irán. Son los cierres del jueves 31 dic 2026; hoy 1 ene los mercados están cerrados por feriado.",
+  "title": "Brent se dispara ~7% por renovada tension EE.UU.-Iran",
+  "detail": "Trading Economics reporta que el Brent subio mas de 5% hacia US$89 el jueves tras informes de que el presidente Trump evalua una nueva ronda de ataques mayores contra Iran. Su tabla de precios muestra Brent en 90.33 (+7.13% en el dia) y WTI en 80.87 (+5.91%).",
   "url": "https://tradingeconomics.com/commodity/brent-crude-oil"
  }
 }
