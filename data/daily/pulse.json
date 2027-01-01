@@ -1,35 +1,35 @@
 {
- "updated": "2026-12-31",
- "updatedLabel": "31 dic 2026",
+ "updated": "2027-01-01",
+ "updatedLabel": "1 ene 2027",
  "indicators": [
   {
    "label": "Brent",
-   "value": "US$87.36/bbl",
-   "delta": "▲ 3.6% dia",
+   "value": "US$90.33/bbl",
+   "delta": "▲ 7.1% dia",
    "sentiment": "adverse"
   },
   {
    "label": "WTI",
-   "value": "US$79.21/bbl",
-   "delta": "▲ 3.7% dia",
+   "value": "US$80.87/bbl",
+   "delta": "▲ 5.9% dia",
    "sentiment": "adverse"
   },
   {
    "label": "Flete BDI",
-   "value": "3,248 (cierre 24 dic)",
+   "value": "3,248 (24 dic 2026)",
    "delta": "≈",
    "sentiment": "neutral"
   },
   {
    "label": "USD/DOP",
-   "value": "61.23",
+   "value": "61.54",
    "delta": "≈",
    "sentiment": "neutral"
   }
  ],
  "breaking": {
-  "title": "Brent rebota ~3.6% en el dia por temor a interrupciones de oferta en Medio Oriente",
-  "detail": "Segun Trading Economics, el Brent subio por encima de US$86 el barril el 31 de diciembre de 2026 y puso fin a tres sesiones de caidas. La fuente atribuye el alza a renovadas preocupaciones por interrupciones de oferta en Medio Oriente, que compensaron la presion de mayores inventarios en EE.UU. La pagina reporta el Brent en 87.40 USD/bbl, un 3.66% mas que el dia anterior.",
-  "url": "https://tradingeconomics.com/commodity/brent-crude-oil"
+  "title": "Crudo se dispara más de 6% en el último día de negociación de 2026",
+  "detail": "Según EnergyNow, el crudo subió con fuerza el 31 de diciembre por reportes de que EE.UU. estudia volver a ataques militares contra Irán. En ese reporte, el WTI iba en US$81.12 (+6.23%) y el Brent en US$89.46 (+6.10%). Los mercados de futuros están cerrados hoy 1 ene por el feriado. Las cifras de Brent y WTI de arriba son los cierres del 31 dic.",
+  "url": "https://energynow.com/2026/12/oil-prices-surge-more-than-6-as-potential-u-s-strikes-on-iran-fuel-supply-fears-on-final-trading-day-of-2026"
  }
 }
